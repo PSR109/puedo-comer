@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0d7a5f">
+<title>Lista de compras según tu condición — descarga gratis (imprimible y PDF)</title>
+<meta name="description" content="Lista de compras chilena según tu condición — diabetes, hipertensión, enfermedad renal, celiaquía, dislipidemia, hígado graso o gastritis — con los alimentos con veredicto «sí» y su porción. Imprimible y en PDF, gratis.">
+<link rel="canonical" href="https://psr109.github.io/puedo-comer/listas-de-compras.html">
+<meta property="og:title" content="Lista de compras según tu condición — gratis">
+<meta property="og:description" content="Los alimentos chilenos con veredicto «sí» para tu condición, con porción, listos para imprimir o descargar en PDF.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://psr109.github.io/puedo-comer/listas-de-compras.html">
+<meta property="og:site_name" content="¿Puedo comer esto?">
+<meta property="og:locale" content="es_CL">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Lista de compras según tu condición: los alimentos chilenos con veredicto sí, imprimibles y en PDF",
+      "inLanguage": "es-CL",
+      "datePublished": "2026-08-03",
+      "dateModified": "2026-08-03",
+      "author": { "@type": "Organization", "name": "¿Puedo comer esto?" },
+      "isPartOf": { "@id": "https://psr109.github.io/puedo-comer/#website" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cómo uso esta lista de compras?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Elige tu condición en el selector y la lista se genera al momento con los alimentos chilenos con veredicto «sí» y su porción de referencia. Puedes imprimirla directo (botón imprimir) o dejar tu correo para descargarla en PDF." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué la lista solo tiene alimentos con veredicto «sí»?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Porque una lista de compras sirve para saber qué llevar, no qué dejar. Los alimentos «con moderación» y «evitar» siguen disponibles en el buscador del sitio, con porción y razón de una línea por condición." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿La lista reemplaza la pauta de mi nutricionista?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. Es contenido educativo basado en fuentes públicas (MINSAL, INTA, OMS) que resume la lógica de nutrientes de cada alimento según condición. Tu pauta personal — cantidades, horarios y restricciones específicas — la define tu nutricionista o médico tratante." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿La lista funciona sin conexión?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Sí. El sitio es una app web instalable (PWA): una vez visitada, la base de alimentos queda guardada en el teléfono y la lista se puede generar e imprimir offline, pensado para usar en el supermercado." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="estilo.css">
+<script src="listas.js" defer></script>
+<script src="leads.js" defer></script>
+<script src="analytics.js" defer></script>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", function () { navigator.serviceWorker.register("sw.js"); });
+}
+</script>
+</head>
+<body class="pagina-listas">
+<header class="sitio">
+  <a href="./" class="marca"><svg class="logo" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M8.2 12.6l2.4 2.4 5-5.4" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>¿Puedo comer esto?</a>
+  <nav>
+    <a href="./#guias">Guías</a>
+    <a href="higado-graso-alimentos-chilenos.html">Hígado graso</a>
+    <a href="gastritis-que-puedo-comer-chile.html">Gastritis</a>
+  </nav>
+</header>
+<main>
+  <h1>Listas de compras según tu condición</h1>
+  <p class="frescura">Publicado y revisado: 2026-08-03 · Fuentes: MINSAL (guías alimentarias, guías clínicas), INTA, OMS</p>
+
+  <div class="aviso">
+    <strong>Contenido educativo, no consejo médico.</strong> La lista junta los alimentos con veredicto «sí» según la lógica de nutrientes de cada condición, con su fuente. No reemplaza tu pauta: <strong>consulta siempre a tu nutricionista o médico tratante</strong>.
+  </div>
+
+  <p class="no-print">La pauta del CESFAM cabe en una hoja; el problema es llevarla al súper. Esta herramienta la traduce: eliges tu condición y obtienes la lista de los alimentos chilenos con veredicto <strong>sí</strong> — con porción concreta — lista para imprimir o descargar en PDF.</p>
+
+  <div class="buscador-fila no-print">
+    <select id="filtro-patologia" aria-label="Elige tu condición">
+      <option value="">Elige tu condición…</option>
+      <option value="diabetes">Diabetes</option>
+      <option value="hipertension">Hipertensión</option>
+      <option value="renal">Enfermedad renal crónica</option>
+      <option value="celiaquia">Celiaquía</option>
+      <option value="dislipidemia">Dislipidemia</option>
+      <option value="higado_graso">Hígado graso</option>
+      <option value="gastritis">Gastritis</option>
+    </select>
+    <button type="button" id="imprimir" class="boton-imprimir" disabled>Imprimir o guardar como PDF</button>
+  </div>
+  <p class="sin-resultados no-print" id="lista-vacia">Elige tu condición arriba y la lista se genera al momento. También funciona sin conexión una vez visitada.</p>
+
+  <div class="lista-compras" id="lista"></div>
+
+  <div class="cta no-print">
+    <h3>Descarga gratis la lista de compras para <span data-condicion-nombre>tu condición</span> — te llega al correo ahora</h3>
+    <p>Déjanos tu correo y te entregamos el enlace de descarga en PDF de inmediato. Además te avisamos cuando salga la guía completa del supermercado según tu condición.</p>
+    <form class="lead-form" data-lead data-guia="lista-compras" data-cta="cta-lista-compras" data-entrega="listas/lista-compras-{condicion}.pdf">
+      <label class="hp" aria-hidden="true">No completar este campo: <input type="text" name="contact_time_x9" tabindex="-1" autocomplete="off"></label>
+      <input type="email" name="email" required placeholder="tu@correo.cl" aria-label="Tu correo electrónico">
+      <button type="submit">Enviarme la lista</button>
+    </form>
+    <p class="boletin-estado" hidden></p>
+  </div>
+
+  <details class="todas-pdf no-print">
+    <summary>¿Buscas otra condición? Todas las listas en PDF</summary>
+    <ul class="guias-lista">
+      <li><a href="listas/lista-compras-diabetes.pdf">Lista de compras — Diabetes</a></li>
+      <li><a href="listas/lista-compras-hipertension.pdf">Lista de compras — Hipertensión</a></li>
+      <li><a href="listas/lista-compras-renal.pdf">Lista de compras — Enfermedad renal crónica</a></li>
+      <li><a href="listas/lista-compras-celiaquia.pdf">Lista de compras — Celiaquía</a></li>
+      <li><a href="listas/lista-compras-dislipidemia.pdf">Lista de compras — Dislipidemia</a></li>
+      <li><a href="listas/lista-compras-higado_graso.pdf">Lista de compras — Hígado graso</a></li>
+      <li><a href="listas/lista-compras-gastritis.pdf">Lista de compras — Gastritis</a></li>
+    </ul>
+  </details>
+
+  <div class="faq no-print">
+    <h2>Preguntas frecuentes</h2>
+    <details>
+      <summary>¿Cómo uso esta lista de compras?</summary>
+      <p>Elige tu condición en el selector y la lista se genera al momento con los alimentos chilenos con veredicto «sí» y su porción de referencia. Puedes imprimirla directo (botón imprimir) o dejar tu correo para descargarla en PDF.</p>
+    </details>
+    <details>
+      <summary>¿Por qué la lista solo tiene alimentos con veredicto «sí»?</summary>
+      <p>Porque una lista de compras sirve para saber qué llevar, no qué dejar. Los alimentos «con moderación» y «evitar» siguen disponibles en el <a href="./">buscador</a>, con porción y razón de una línea por condición.</p>
+    </details>
+    <details>
+      <summary>¿La lista reemplaza la pauta de mi nutricionista?</summary>
+      <p>No. Es contenido educativo basado en fuentes públicas (MINSAL, INTA, OMS) que resume la lógica de nutrientes de cada alimento según condición. Tu pauta personal — cantidades, horarios y restricciones específicas — la define tu nutricionista o médico tratante.</p>
+    </details>
+    <details>
+      <summary>¿La lista funciona sin conexión?</summary>
+      <p>Sí. El sitio es una app web instalable (PWA): una vez visitada, la base de alimentos queda guardada en el teléfono y la lista se puede generar e imprimir offline, pensado para usar en el supermercado.</p>
+    </details>
+  </div>
+</main>
+<footer class="sitio">
+  <p>Fuentes: MINSAL — Guías alimentarias para la población chilena y guías clínicas; INTA — composición de alimentos chilenos; OMS — sodio, azúcares libres y alcohol. Contenido educativo, no consejo médico. Última revisión: 2026-08-03.</p>
+</footer>
+</body>
+</html>

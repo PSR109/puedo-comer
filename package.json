@@ -1,0 +1,13 @@
+{
+  "name": "puedo-comer",
+  "private": true,
+  "type": "module",
+  "description": "¿Puedo comer esto? — mini-sitio pSEO + PWA: veredicto educativo de alimentos chilenos según condición de salud. Los 5 checks (CI) son Node puro y NO requieren instalar nada; playwright-core solo se usa para regenerar los PDFs de las listas de compras (script manual).",
+  "scripts": {
+    "check": "node scripts/check-html.mjs && node scripts/check-links.mjs && node scripts/check-sitemap.mjs && node scripts/check-data.mjs && node scripts/check-pwa.mjs",
+    "build:listas-pdf": "node scripts/build-listas-pdf.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.61.1"
+  }
+}

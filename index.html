@@ -7,10 +7,10 @@
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#14181d">
 <meta name="theme-color" content="#0d7a5f">
 <title>¿Puedo comer esto? — alimentos chilenos según tu condición</title>
-<meta name="description" content="¿Un diabético puede comer marraqueta? ¿Un celíaco, mote con huesillo? Veredicto educativo (sí / con moderación / evitar) de 30 alimentos y platos chilenos según diabetes, hipertensión, enfermedad renal, celiaquía y dislipidemia. Con porción, razón y fuente.">
+<meta name="description" content="¿Un diabético puede comer marraqueta? ¿Un celíaco, mote con huesillo? Veredicto educativo (sí / con moderación / evitar) de 40 alimentos y platos chilenos según diabetes, hipertensión, enfermedad renal, celiaquía, dislipidemia, hígado graso y gastritis. Con porción, razón y fuente.">
 <link rel="canonical" href="https://psr109.github.io/puedo-comer/">
 <meta property="og:title" content="¿Puedo comer esto? — alimentos chilenos según tu condición">
-<meta property="og:description" content="Veredicto educativo de 30 alimentos chilenos según diabetes, hipertensión, enfermedad renal, celiaquía y dislipidemia. Con porción y fuente.">
+<meta property="og:description" content="Veredicto educativo de 40 alimentos chilenos según diabetes, hipertensión, enfermedad renal, celiaquía, dislipidemia, hígado graso y gastritis. Con porción y fuente.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://psr109.github.io/puedo-comer/">
 <meta property="og:site_name" content="¿Puedo comer esto?">
@@ -26,7 +26,7 @@
       "@id": "https://psr109.github.io/puedo-comer/#website",
       "url": "https://psr109.github.io/puedo-comer/",
       "name": "¿Puedo comer esto?",
-      "description": "Veredicto educativo de alimentos y platos chilenos según condición de salud: diabetes, hipertensión, enfermedad renal, celiaquía y dislipidemia.",
+      "description": "Veredicto educativo de alimentos y platos chilenos según condición de salud: diabetes, hipertensión, enfermedad renal, celiaquía, dislipidemia, hígado graso y gastritis.",
       "inLanguage": "es-CL"
     },
     {
@@ -80,6 +80,7 @@ if ("serviceWorker" in navigator) {
   <a href="./" class="marca"><svg class="logo" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M8.2 12.6l2.4 2.4 5-5.4" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>¿Puedo comer esto?</a>
   <nav>
     <a href="#guias">Guías</a>
+    <a href="listas-de-compras.html">Listas de compras</a>
     <a href="comer-fuera-celiaco-chile.html">Celíacos</a>
     <a href="sellos-alto-en-por-patologia.html">Sellos</a>
   </nav>
@@ -87,7 +88,7 @@ if ("serviceWorker" in navigator) {
 <main>
   <h1>¿Puedo comer esto?</h1>
   <p class="sumario">El buscador que responde en chileno: escribe un alimento o plato típico, elige tu condición y obtén un veredicto educativo — <strong>sí</strong>, <strong>con moderación</strong> o <strong>evitar</strong> — con porción concreta y la razón de una línea.</p>
-  <p class="frescura">Base de 30 alimentos · revisada el 2026-08-03 · fuentes MINSAL, INTA y OMS</p>
+  <p class="frescura">Base de 40 alimentos × 7 condiciones · revisada el 2026-08-03 · fuentes MINSAL, INTA y OMS</p>
 
   <div class="aviso">
     <strong>Contenido educativo, no consejo médico.</strong> Cada veredicto explica la lógica de nutrientes (carbohidratos, sodio, potasio, gluten) según la condición, con su fuente. No reemplaza tu pauta: <strong>consulta siempre a tu nutricionista o médico tratante</strong>.
@@ -102,6 +103,8 @@ if ("serviceWorker" in navigator) {
       <option value="renal">Enfermedad renal crónica</option>
       <option value="celiaquia">Celiaquía</option>
       <option value="dislipidemia">Dislipidemia</option>
+      <option value="higado_graso">Hígado graso</option>
+      <option value="gastritis">Gastritis</option>
     </select>
   </div>
   <p class="sin-resultados" id="sin-resultados" hidden>No encontramos ese alimento en la base todavía. Prueba con otro nombre o revisa las guías de abajo.</p>
@@ -109,7 +112,7 @@ if ("serviceWorker" in navigator) {
 
   <div class="cta" id="guia-pdf">
     <h3>Guía PDF del supermercado chileno según tu condición</h3>
-    <p>Estamos armando la guía imprimible para llevar al súper: qué sellos mirar según tu condición, reemplazos baratos de la pauta del CESFAM y lista de compras lista. Déjanos tu correo y te avisamos cuando salga.</p>
+    <p>Estamos armando la guía imprimible para llevar al súper: qué sellos mirar según tu condición, reemplazos baratos de la pauta del CESFAM y lista de compras lista. Déjanos tu correo y te avisamos cuando salga. Mientras tanto, ya puedes descargar la <a href="listas-de-compras.html">lista de compras según tu condición</a> (gratis, imprimible y en PDF).</p>
     <form class="lead-form" data-lead data-guia="supermercado" data-cta="cta-guia-pdf">
       <label class="hp" aria-hidden="true">No completar este campo: <input type="text" name="contact_time_x9" tabindex="-1" autocomplete="off"></label>
       <input type="email" name="email" required placeholder="tu@correo.cl" aria-label="Tu correo electrónico">
@@ -133,6 +136,8 @@ if ("serviceWorker" in navigator) {
     <li><a href="guia-supermercado-diabetico-chile.html">Guía del supermercado para diabéticos en Chile</a> <span class="nota">— pasillo por pasillo.</span></li>
     <li><a href="comer-sano-barato-chile.html">Comer sano y barato en Chile</a> <span class="nota">— legumbres, feria y temporada: la pauta que sí se puede pagar.</span></li>
     <li><a href="potasio-y-renal-alimentos-chilenos.html">Potasio y enfermedad renal: alimentos chilenos</a> <span class="nota">— cuáles suben y cuáles bajan el potasio del plato.</span></li>
+    <li><a href="higado-graso-alimentos-chilenos.html">Hígado graso: alimentos chilenos que suman y que restan</a> <span class="nota">— azúcar, fritura y alcohol: los tres que el hígado paga.</span></li>
+    <li><a href="gastritis-que-puedo-comer-chile.html">Gastritis: qué puedo comer en Chile</a> <span class="nota">— ají, café y cítricos: los irritantes clásicos y sus matices honestos.</span></li>
   </ul>
 
   <h2>Por qué existe este sitio</h2>

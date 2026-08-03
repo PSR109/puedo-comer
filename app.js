@@ -2,14 +2,16 @@
 //
 // Carga data/alimentos.json (base local, cacheada por el service worker) y
 // filtra por texto y/o patología. Al hacer clic en un alimento se despliega
-// el detalle con el veredicto para las 5 patologías: sí / con moderación /
-// evitar, con porción concreta y razón de una línea con su fuente.
+// el detalle con el veredicto para las 7 patologías: sí / con moderación /
+// evitar, con porción concreta y razón de una línea con su fuente. Cuando el
+// veredicto para la patología elegida es "evitar", la tarjeta muestra el
+// bloque "¿Y qué como entonces?" con los reemplazos del alimento.
 // Sin frameworks, sin red salvo el fetch del JSON local.
 (function () {
   "use strict";
 
   var ETIQUETA_V = { si: "Sí", moderacion: "Con moderación", evitar: "Evitar" };
-  var ORDEN_PATO = ["diabetes", "hipertension", "renal", "celiaquia", "dislipidemia"];
+  var ORDEN_PATO = ["diabetes", "hipertension", "renal", "celiaquia", "dislipidemia", "higado_graso", "gastritis"];
 
   var contenedor = document.getElementById("resultados");
   var input = document.getElementById("buscador");
@@ -60,8 +62,23 @@
       '<article class="tarjeta" data-id="' + a.id + '" tabindex="0" role="button" aria-expanded="false">' +
       "<h3>" + escapeHtml(a.nombre) + "</h3>" +
       "<div>" + pildoras + "</div>" +
+      reemplazosHtml(a, patologiaFiltro) +
       '<span class="categoria">' + escapeHtml(a.categoria) + " · toca para ver porción y razón</span>" +
       "</article>"
+    );
+  }
+
+  // CTA por veredicto: si para la patología elegida el veredicto es "evitar",
+  // ofrece los reemplazos concretos del alimento (data: campo reemplazos).
+  function reemplazosHtml(a, patologiaKey) {
+    if (!patologiaKey || !a.patologias[patologiaKey]) return "";
+    if (a.patologias[patologiaKey].v !== "evitar") return "";
+    var lista = a.reemplazos && a.reemplazos[patologiaKey];
+    if (!lista || !lista.length) return "";
+    var items = lista.map(function (r) { return "<li>" + escapeHtml(r) + "</li>"; }).join("");
+    return (
+      '<div class="reemplazos"><strong>¿Y qué como entonces?</strong>' +
+      "<ul>" + items + "</ul></div>"
     );
   }
 
@@ -73,7 +90,7 @@
         "<th>" + escapeHtml(datos.patologias[k]) + "</th>" +
         '<td><span class="veredicto ' + p.v + '">' + ETIQUETA_V[p.v] + "</span></td>" +
         "<td>" + escapeHtml(p.porcion) + "</td>" +
-        "<td>" + escapeHtml(p.nota) + '<br><span class="fuente">Fuente: ' + escapeHtml(p.fuente) + "</span></td>" +
+        "<td>" + escapeHtml(p.nota) + reemplazosHtml(a, k) + '<br><span class="fuente">Fuente: ' + escapeHtml(p.fuente) + "</span></td>" +
         "</tr>"
       );
     }).join("");

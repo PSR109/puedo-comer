@@ -2,8 +2,9 @@
 
 Mini-sitio pSEO + PWA: veredicto educativo de alimentos y platos chilenos
 (marraqueta, porotos, mote con huesillo, completo…) según condición de salud
-— diabetes, hipertensión, enfermedad renal crónica, celiaquía y dislipidemia —
-con porción concreta y la razón de una línea con su fuente (MINSAL/INTA/OMS).
+— diabetes, hipertensión, enfermedad renal crónica, celiaquía, dislipidemia,
+hígado graso y gastritis — con porción concreta y la razón de una línea con
+su fuente (MINSAL/INTA/OMS).
 
 **Producción:** https://psr109.github.io/puedo-comer/
 
@@ -21,7 +22,7 @@ Nadie responde «¿puedo comer X con MI enfermedad?» en términos chilenos
 
 ## Kill criteria (archivar si)
 
-- **90 días sin top-10** en las keywords objetivo (las 12 queries pSEO), **o**
+- **90 días sin top-10** en las keywords objetivo (las queries pSEO), **o**
 - **<3% de CTR a la guía PDF** (CTA de captura de correo) con 500+ visitas.
 
 Medición: beacons propios a `/api/eventos` (`type:"pageview"` y `type:"click"`
@@ -32,10 +33,15 @@ con `ctx:"cta-guia-pdf"`, campo `origen:"puedo-comer"`) + Search Console.
 HTML estático a mano (sin framework, sin build), CSS simple, JS vanilla.
 Mismo patrón que el repo hermano `guias-chile`.
 
-- `index.html` — buscador que filtra `data/alimentos.json` (30 alimentos ×
-  5 patologías: veredicto + porción + nota + fuente por celda).
-- 12 páginas pSEO (`*.html` en raíz) — title/meta por query, JSON-LD
+- `index.html` — buscador que filtra `data/alimentos.json` (40 alimentos ×
+  7 patologías: veredicto + porción + nota + fuente por celda; los veredictos
+  «evitar» muestran el bloque «¿Y qué como entonces?» con reemplazos).
+- 14 páginas pSEO (`*.html` en raíz) — title/meta por query, JSON-LD
   Article + FAQPage, canonical, fuentes citadas, fecha de revisión.
+- `listas-de-compras.html` — lead magnet: lista imprimible por patología
+  (veredictos «sí», CSS `@page`/print) + PDF por condición en `listas/`
+  (generados con `scripts/build-listas-pdf.mjs`; el formulario entrega el
+  link tras el correo y segmenta el lead con `ctx:"condicion:<key>"`).
 - PWA: `manifest.webmanifest`, íconos 192/512 (`scripts/make-icons.mjs`,
   Node puro), `sw.js` cache-first con precache del sitio completo +
   `offline.html`.
@@ -52,12 +58,25 @@ Mismo patrón que el repo hermano `guias-chile`.
 node scripts/check-html.mjs     # estructura, balance de tags, canonical, fechas JSON-LD
 node scripts/check-links.mjs    # enlaces internos vivos
 node scripts/check-sitemap.mjs  # XML válido, sin DTD, URLs existentes
-node scripts/check-data.mjs     # 30×5 veredictos con porción, nota y fuente
+node scripts/check-data.mjs     # 40×7 veredictos con porción, nota y fuente (+reemplazos)
 node scripts/check-pwa.mjs      # manifest, íconos, PRE_CACHE sin rutas muertas
 ```
 
 CI: `.github/workflows/ci.yml` (GitHub Actions, Node 24) corre los 5 gates en
 push/PR a `main`. Deploy: GitHub Pages desde `main` (raíz).
+
+## PDFs de las listas (opcional, no corre en CI)
+
+```bash
+npm install                    # una vez: instala playwright-core (única dep)
+npm run build:listas-pdf       # regenera listas/lista-compras-*.pdf desde el JSON
+```
+
+Requiere un Chromium de Playwright en la caché del sistema
+(`npx playwright install chromium` si no hay). Si playwright-core no está
+disponible, el fallback es el imprimible de `listas-de-compras.html`
+(imprimir → guardar como PDF del navegador). Re-correr el script cada vez
+que cambie `data/alimentos.json`.
 
 ## Reglas editoriales (duras)
 

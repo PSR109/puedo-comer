@@ -132,3 +132,41 @@ footer.sitio {
   font-size: 13.5px; max-width: 780px; margin: 0 auto;
 }
 footer.sitio a { color: var(--suave); }
+
+/* CTA por veredicto "evitar" — ¿Y qué como entonces? (index, tarjeta y detalle) */
+.reemplazos {
+  margin-top: 10px; padding: 8px 12px; border-radius: 8px;
+  background: var(--si-fondo); font-size: 14px;
+}
+.reemplazos strong { color: var(--si); font-size: 13px; }
+.reemplazos ul { margin: 4px 0 0; padding-left: 18px; }
+.reemplazos li { font-size: 13.5px; }
+.detalle .reemplazos { margin: 8px 0; }
+
+/* Lista de compras imprimible (listas-de-compras.html) */
+.boton-imprimir {
+  padding: 10px 18px; border-radius: 8px; border: 1px solid var(--acento); cursor: pointer;
+  background: var(--acento); color: var(--acento-texto); font-weight: 600; font-size: 15px;
+}
+.boton-imprimir:disabled { opacity: .5; cursor: default; }
+.lista-compras { margin: 10px 0 30px; }
+.lista-titulo { margin-top: 24px; }
+.lista-sub { color: var(--suave); font-size: 13.5px; }
+.lista-grupo { break-inside: avoid; margin: 18px 0; }
+.lista-grupo h3 { margin: 0 0 6px; border-bottom: 2px solid var(--acento); padding-bottom: 4px; }
+.lista-grupo ul { list-style: none; margin: 0; padding: 0; }
+.lista-grupo li { padding: 4px 0; border-bottom: 1px dotted var(--borde); }
+.lista-grupo .item-porcion { color: var(--suave); font-size: 14px; }
+.lista-pie { color: var(--suave); font-size: 13px; margin-top: 24px; }
+.todas-pdf { margin: 24px 0; }
+.todas-pdf summary { cursor: pointer; font-weight: 600; }
+
+/* Impresión: en la página de listas se imprime SOLO la lista (sin nav, CTA ni FAQ) */
+@page { margin: 14mm; }
+@media print {
+  body.pagina-listas header.sitio,
+  body.pagina-listas footer.sitio,
+  body.pagina-listas .no-print { display: none; }
+  body.pagina-listas main { max-width: none; padding: 0; }
+  body.pagina-listas .lista-compras { margin: 0; }
+}

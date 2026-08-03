@@ -6,7 +6,9 @@
     "hipertension": "Hipertensión",
     "renal": "Enfermedad renal crónica",
     "celiaquia": "Celiaquía",
-    "dislipidemia": "Dislipidemia (colesterol/triglicéridos altos)"
+    "dislipidemia": "Dislipidemia (colesterol/triglicéridos altos)",
+    "higado_graso": "Hígado graso (esteatosis hepática)",
+    "gastritis": "Gastritis"
   },
   "veredictos": {
     "si": "Sí",
@@ -23,7 +25,12 @@
         "hipertension": { "v": "moderacion", "porcion": "1 unidad al día, contando el resto de la sal", "nota": "El pan chileno llega a ~830 mg de sodio por 100 g y es la mayor fuente de sal de la dieta nacional.", "fuente": "INTA/MINSAL, sodio en panes chilenos" },
         "renal": { "v": "moderacion", "porcion": "½ a 1 unidad al día", "nota": "Lo que manda aquí es el sodio del pan; en enfermedad renal la meta es menos de 5 g de sal al día.", "fuente": "MINSAL guía ERC / OMS sodio" },
         "celiaquia": { "v": "evitar", "porcion": "—", "nota": "Es harina de trigo: contiene gluten. No hay versión de marraqueta tradicional apta.", "fuente": "Ley 21.362 (Ley Celíaca) / Fundación Convivir" },
-        "dislipidemia": { "v": "moderacion", "porcion": "1 unidad al día", "nota": "Cereal refinado sin fibra: el exceso de harinas blancas se asocia a triglicéridos altos.", "fuente": "OMS/MINSAL, guías alimentarias" }
+        "dislipidemia": { "v": "moderacion", "porcion": "1 unidad al día", "nota": "Cereal refinado sin fibra: el exceso de harinas blancas se asocia a triglicéridos altos.", "fuente": "OMS/MINSAL, guías alimentarias" },
+        "higado_graso": { "v": "moderacion", "porcion": "½ a 1 unidad al día", "nota": "Las harinas refinadas en exceso se transforman en grasa en el hígado; la porción manda, no el tipo de pan.", "fuente": "MINSAL, guías alimentarias" },
+        "gastritis": { "v": "si", "porcion": "1 unidad", "nota": "El pan no es un irritante gástrico clásico y suele ser de lo mejor tolerado, incluso en crisis.", "fuente": "ACG/CAG, guía de dispepsia" }
+      },
+      "reemplazos": {
+        "celiaquia": ["Pan sin gluten certificado (sello «sin gluten» en el envase)", "Pan casero de harina de arroz o mix sin gluten"]
       }
     },
     {
@@ -35,7 +42,12 @@
         "hipertension": { "v": "moderacion", "porcion": "1 unidad al día", "nota": "El sodio es el del pan chileno común (~830 mg/100 g): es sal que se come sin notarse.", "fuente": "INTA/MINSAL, sodio en panes" },
         "renal": { "v": "moderacion", "porcion": "½ a 1 unidad al día", "nota": "Limita por sodio, igual que cualquier pan; suma la sal de todo el día.", "fuente": "MINSAL guía ERC / OMS sodio" },
         "celiaquia": { "v": "evitar", "porcion": "—", "nota": "Harina de trigo con gluten; además se amasa en superficies compartidas con otros panes.", "fuente": "Ley 21.362 / Fundación Convivir" },
-        "dislipidemia": { "v": "moderacion", "porcion": "1 unidad al día", "nota": "Lleva manteca o aceite en la masa: algo más de grasa saturada que la marraqueta.", "fuente": "INTA, composición de alimentos chilenos" }
+        "dislipidemia": { "v": "moderacion", "porcion": "1 unidad al día", "nota": "Lleva manteca o aceite en la masa: algo más de grasa saturada que la marraqueta.", "fuente": "INTA, composición de alimentos chilenos" },
+        "higado_graso": { "v": "moderacion", "porcion": "½ a 1 unidad al día", "nota": "Harina refinada más grasa en la masa: mismo cuidado que con cualquier cereal blanco.", "fuente": "MINSAL, guías alimentarias" },
+        "gastritis": { "v": "si", "porcion": "1 unidad", "nota": "Igual que el resto del pan: bien tolerado; lo que puede molestar es lo que se le pone encima.", "fuente": "ACG/CAG, guía de dispepsia" }
+      },
+      "reemplazos": {
+        "celiaquia": ["Pan sin gluten certificado", "Pan de molde sin gluten de panadería apta (ver listado de Fundación Convivir)"]
       }
     },
     {
@@ -47,7 +59,12 @@
         "hipertension": { "v": "moderacion", "porcion": "1 a 2 rebanadas al día", "nota": "Ojo: integral no significa bajo en sodio; el pan integral chileno tiene sal similar al blanco.", "fuente": "INTA/MINSAL, sodio en panes" },
         "renal": { "v": "moderacion", "porcion": "1 rebanada", "nota": "Tiene más fósforo y potasio que el pan blanco; en etapas avanzadas puede convenir el blanco. Consulta con tu nutricionista.", "fuente": "MINSAL guía ERC" },
         "celiaquia": { "v": "evitar", "porcion": "—", "nota": "Sigue siendo trigo: el gluten no desaparece por ser integral.", "fuente": "Ley 21.362 / Fundación Convivir" },
-        "dislipidemia": { "v": "si", "porcion": "1 a 2 rebanadas al día", "nota": "La fibra integral ayuda al control del colesterol; verifica que el primer ingrediente sea harina integral.", "fuente": "OMS/MINSAL, guías alimentarias" }
+        "dislipidemia": { "v": "si", "porcion": "1 a 2 rebanadas al día", "nota": "La fibra integral ayuda al control del colesterol; verifica que el primer ingrediente sea harina integral.", "fuente": "OMS/MINSAL, guías alimentarias" },
+        "higado_graso": { "v": "si", "porcion": "1 a 2 rebanadas al día", "nota": "La fibra integral se asocia a mejor perfil metabólico; verifica que el primer ingrediente sea harina integral.", "fuente": "MINSAL, guías alimentarias" },
+        "gastritis": { "v": "moderacion", "porcion": "1 rebanada", "nota": "La fibra insoluble puede molestar a algunas personas durante una crisis; fuera de crisis suele tolerarse bien.", "fuente": "ACG/CAG, guía de dispepsia" }
+      },
+      "reemplazos": {
+        "celiaquia": ["Pan de semillas sin gluten certificado", "Pan casero de trigo sarraceno o quinoa"]
       }
     },
     {
@@ -59,7 +76,14 @@
         "hipertension": { "v": "evitar", "porcion": "—", "nota": "Pan + vienesa + mayonesa suman con facilidad más de 1.000 mg de sodio: la mitad del límite diario en un solo ítem.", "fuente": "OMS sodio <2 g/día / INTA" },
         "renal": { "v": "evitar", "porcion": "—", "nota": "La vienesa es carne procesada: sodio, fósforo y aditivos con potasio que el riñón sano filtra y el enfermo no.", "fuente": "MINSAL guía ERC" },
         "celiaquia": { "v": "evitar", "porcion": "—", "nota": "El pan es de trigo y muchas vienesas llevan gluten como aglutinante: revisar siempre el listado de aptos.", "fuente": "Ley 21.362 / Fundación Convivir" },
-        "dislipidemia": { "v": "moderacion", "porcion": "1 unidad ocasional", "nota": "Vienesa y mayo aportan grasa saturada; la palta es la única parte que suma grasa buena.", "fuente": "MINSAL, guías alimentarias" }
+        "dislipidemia": { "v": "moderacion", "porcion": "1 unidad ocasional", "nota": "Vienesa y mayo aportan grasa saturada; la palta es la única parte que suma grasa buena.", "fuente": "MINSAL, guías alimentarias" },
+        "higado_graso": { "v": "moderacion", "porcion": "1 ocasional, con agua", "nota": "Pan refinado + vienesa procesada + mayo: grasa saturada y harina blanca juntas; no es plato de todos los días.", "fuente": "MINSAL, guías alimentarias" },
+        "gastritis": { "v": "evitar", "porcion": "—", "nota": "Vienesa procesada + mayo: comida grasa de digestión lenta, de lo que más síntomas da con la mucosa irritada.", "fuente": "ACG/CAG, guía de dispepsia" }
+      },
+      "reemplazos": {
+        "hipertension": ["Churrasco casero con poca sal, palta y tomate", "Sandwich de pollo casero sin embutido"],
+        "renal": ["Sandwich casero de pollo a la plancha, pan en porción", "Churrasco de carne magra tamaño palma, sin vienesa"],
+        "celiaquia": ["Completo con pan sin gluten certificado y vienesa apta", "Hamburguesa casera sin pan, con palta y tomate"]
       }
     },
     {
@@ -71,7 +95,9 @@
         "hipertension": { "v": "si", "porcion": "1 plato", "nota": "Casera y con poca sal es de los platos más amigables con la presión: la sal se controla en la olla, no en la mesa.", "fuente": "OMS sodio / MINSAL guías alimentarias" },
         "renal": { "v": "moderacion", "porcion": "1 plato, papa remojada", "nota": "Papa y zapallo son altos en potasio: remojar la papa picada y botar esa agua baja su potasio.", "fuente": "MINSAL guía ERC, técnicas de remojo" },
         "celiaquia": { "v": "si", "porcion": "1 plato", "nota": "Naturalmente sin gluten; ojo solo con caldos en cubo o concentrados, que pueden contenerlo.", "fuente": "Fundación Convivir, listado de aptos" },
-        "dislipidemia": { "v": "si", "porcion": "1 plato", "nota": "Con carne magra o ave sin piel y espumando la grasa del caldo, es un plato magro.", "fuente": "MINSAL, guías alimentarias" }
+        "dislipidemia": { "v": "si", "porcion": "1 plato", "nota": "Con carne magra o ave sin piel y espumando la grasa del caldo, es un plato magro.", "fuente": "MINSAL, guías alimentarias" },
+        "higado_graso": { "v": "si", "porcion": "1 plato", "nota": "Caldo casero con carne magra o ave sin piel: de los platos chilenos más amigables con el hígado.", "fuente": "MINSAL, guías alimentarias" },
+        "gastritis": { "v": "si", "porcion": "1 plato", "nota": "Caldo casero suave, sin ají ni fritura: de los platos chilenos mejor tolerados.", "fuente": "MINSAL, guías alimentarias" }
       }
     },
     {
@@ -83,7 +109,9 @@
         "hipertension": { "v": "si", "porcion": "1 plato", "nota": "El potasio y la fibra de las legumbres ayudan al control de la presión; sin longaniza ni sal extra.", "fuente": "MINSAL/OMS, patrón DASH" },
         "renal": { "v": "moderacion", "porcion": "½ a 1 taza, según etapa", "nota": "Altos en potasio y fósforo: remojar 12 h y botar el agua los reduce; en ERC avanzada se limitan por pauta.", "fuente": "MINSAL guía ERC" },
         "celiaquia": { "v": "si", "porcion": "1 plato", "nota": "Las legumbres no tienen gluten; las riendas (tallarines) sí, salvo versión sin gluten.", "fuente": "Fundación Convivir" },
-        "dislipidemia": { "v": "si", "porcion": "1 plato", "nota": "La fibra soluble de los porotos ayuda a bajar el colesterol LDL.", "fuente": "OMS/MINSAL, guías alimentarias" }
+        "dislipidemia": { "v": "si", "porcion": "1 plato", "nota": "La fibra soluble de los porotos ayuda a bajar el colesterol LDL.", "fuente": "OMS/MINSAL, guías alimentarias" },
+        "higado_graso": { "v": "si", "porcion": "1 plato", "nota": "Legumbres con fibra soluble: la evidencia las asocia a mejor control de peso y de grasa hepática.", "fuente": "MINSAL, guías alimentarias" },
+        "gastritis": { "v": "moderacion", "porcion": "1 porción chica", "nota": "No irritan la mucosa, pero su fibra fermenta y puede dar distensión: depende de la persona y de la porción.", "fuente": "ACG/CAG, guía de dispepsia" }
       }
     },
     {
@@ -95,7 +123,9 @@
         "hipertension": { "v": "si", "porcion": "1 plato", "nota": "Bajas en sodio natural y ricas en potasio y magnesio, minerales amigos de la presión arterial.", "fuente": "MINSAL/OMS, patrón DASH" },
         "renal": { "v": "moderacion", "porcion": "½ a 1 taza, según etapa", "nota": "Potasio y fósforo altos: remojo + agua nueva de cocción, y en ERC avanzada cantidad fijada por pauta.", "fuente": "MINSAL guía ERC" },
         "celiaquia": { "v": "si", "porcion": "1 plato", "nota": "Sin gluten naturalmente; cuidado solo con caldos en cubo o embutidos agregados.", "fuente": "Fundación Convivir" },
-        "dislipidemia": { "v": "si", "porcion": "1 plato", "nota": "Prácticamente sin grasa y con fibra soluble: plato de apoyo para bajar LDL.", "fuente": "OMS/MINSAL, guías alimentarias" }
+        "dislipidemia": { "v": "si", "porcion": "1 plato", "nota": "Prácticamente sin grasa y con fibra soluble: plato de apoyo para bajar LDL.", "fuente": "OMS/MINSAL, guías alimentarias" },
+        "higado_graso": { "v": "si", "porcion": "1 plato", "nota": "Fibra y proteína vegetal sin grasa saturada: plato base del patrón que cuida el hígado.", "fuente": "MINSAL, guías alimentarias" },
+        "gastritis": { "v": "moderacion", "porcion": "1 porción chica", "nota": "Misma lógica que los porotos: bien toleradas por muchos, pesadas para otros; prueba en porción chica.", "fuente": "ACG/CAG, guía de dispepsia" }
       }
     },
     {
@@ -107,7 +137,9 @@
         "hipertension": { "v": "si", "porcion": "1 taza cocido", "nota": "Naturalmente bajo en sodio: el riesgo es la sal que se le echa al cocerlo.", "fuente": "OMS sodio / MINSAL" },
         "renal": { "v": "si", "porcion": "1 taza cocido", "nota": "Bajo en potasio frente a la papa: suele ser el energético preferido en pautas renales.", "fuente": "MINSAL guía ERC" },
         "celiaquia": { "v": "si", "porcion": "1 taza cocido", "nota": "El arroz no tiene gluten; base segura de la dieta celíaca.", "fuente": "Fundación Convivir" },
-        "dislipidemia": { "v": "moderacion", "porcion": "½ a 1 taza", "nota": "Porción controlada; el exceso de cereales refinados se transforma en triglicéridos.", "fuente": "OMS/MINSAL, guías alimentarias" }
+        "dislipidemia": { "v": "moderacion", "porcion": "½ a 1 taza", "nota": "Porción controlada; el exceso de cereales refinados se transforma en triglicéridos.", "fuente": "OMS/MINSAL, guías alimentarias" },
+        "higado_graso": { "v": "moderacion", "porcion": "½ a 1 taza cocido", "nota": "Cereal refinado: en porción medida entra; el exceso de almidones blancos suma grasa hepática.", "fuente": "MINSAL, guías alimentarias" },
+        "gastritis": { "v": "si", "porcion": "1 taza cocido", "nota": "El clásico de las pautas suaves: bajo en grasa, sin acidez ni irritantes.", "fuente": "MINSAL, guías alimentarias" }
       }
     },
     {
@@ -119,7 +151,12 @@
         "hipertension": { "v": "moderacion", "porcion": "1, ocasional", "nota": "Masa + pino + aceitunas suman sodio de sobra para una comida; no es plato de todos los días.", "fuente": "OMS sodio / INTA" },
         "renal": { "v": "moderacion", "porcion": "1, ocasional", "nota": "Sodio alto y proteína completa en un solo ítem; ocasional y contando el resto del día.", "fuente": "MINSAL guía ERC" },
         "celiaquia": { "v": "evitar", "porcion": "—", "nota": "La masa es harina de trigo; las versiones sin gluten existen pero deben estar certificadas.", "fuente": "Ley 21.362 / Fundación Convivir" },
-        "dislipidemia": { "v": "moderacion", "porcion": "1 de horno, nunca frita", "nota": "La masa lleva grasa; la frita suma aceite de fritura. De horno y ocasional.", "fuente": "MINSAL, guías alimentarias" }
+        "dislipidemia": { "v": "moderacion", "porcion": "1 de horno, nunca frita", "nota": "La masa lleva grasa; la frita suma aceite de fritura. De horno y ocasional.", "fuente": "MINSAL, guías alimentarias" },
+        "higado_graso": { "v": "moderacion", "porcion": "1 de horno, ocasional", "nota": "Masa con grasa + harina refinada; la frita queda fuera. De horno y no todos los días.", "fuente": "MINSAL, guías alimentarias" },
+        "gastritis": { "v": "moderacion", "porcion": "1 de horno, ocasional", "nota": "La grasa de la masa retrasa la digestión; de horno y ocasional, nunca frita.", "fuente": "ACG/CAG, guía de dispepsia" }
+      },
+      "reemplazos": {
+        "celiaquia": ["Empanada sin gluten certificada (hay marcas y pastelerías aptas)", "Pino casero servido sin masa, con arroz"]
       }
     },
     {
@@ -131,7 +168,9 @@
         "hipertension": { "v": "moderacion", "porcion": "1 porción", "nota": "El sodio viene del pino y de la sal de la pastelera; casero se controla mejor.", "fuente": "OMS sodio / INTA" },
         "renal": { "v": "moderacion", "porcion": "1 porción chica", "nota": "Choclo alto en potasio + proteína del pino: porción chica y no el mismo día que legumbres.", "fuente": "MINSAL guía ERC" },
         "celiaquia": { "v": "moderacion", "porcion": "1 porción", "nota": "La receta tradicional no lleva harina, pero verifica el pino (caldos, aliños) y la contaminación cruzada.", "fuente": "Fundación Convivir" },
-        "dislipidemia": { "v": "moderacion", "porcion": "1 porción chica", "nota": "La pastelera lleva manteca o aceite; con carne magra en el pino baja bastante la grasa total.", "fuente": "MINSAL, guías alimentarias" }
+        "dislipidemia": { "v": "moderacion", "porcion": "1 porción chica", "nota": "La pastelera lleva manteca o aceite; con carne magra en el pino baja bastante la grasa total.", "fuente": "MINSAL, guías alimentarias" },
+        "higado_graso": { "v": "moderacion", "porcion": "1 porción chica", "nota": "Choclo + manteca de la pastelera: porción chica y sin azúcar espolvoreada encima.", "fuente": "MINSAL, guías alimentarias" },
+        "gastritis": { "v": "moderacion", "porcion": "1 porción chica", "nota": "La manteca de la pastelera lo hace de digestión lenta; porción chica y ver tolerancia.", "fuente": "ACG/CAG, guía de dispepsia" }
       }
     },
     {
@@ -143,7 +182,14 @@
         "hipertension": { "v": "evitar", "porcion": "—", "nota": "Mariscos cocidos en su jugo + longaniza + ahumados: sodio muy alto en una sola comida.", "fuente": "OMS sodio / INTA" },
         "renal": { "v": "evitar", "porcion": "—", "nota": "Sodio altísimo, potasio de la papa y una carga de proteína de varias fuentes a la vez.", "fuente": "MINSAL guía ERC" },
         "celiaquia": { "v": "moderacion", "porcion": "1 porción", "nota": "Chapaleles y milcaos son de papa (sin gluten), pero el hoyo y las cocinas compartidas hacen alta la contaminación cruzada.", "fuente": "Fundación Convivir" },
-        "dislipidemia": { "v": "evitar", "porcion": "—", "nota": "Longaniza, costillar y milcao frito: grasa saturada y fritura en porción grande.", "fuente": "MINSAL, guías alimentarias" }
+        "dislipidemia": { "v": "evitar", "porcion": "—", "nota": "Longaniza, costillar y milcao frito: grasa saturada y fritura en porción grande.", "fuente": "MINSAL, guías alimentarias" },
+        "higado_graso": { "v": "evitar", "porcion": "—", "nota": "Longaniza, ahumados y milcao frito en porción grande: grasa saturada y fritura, lo que más pesa en el hígado graso.", "fuente": "MINSAL, guías alimentarias" },
+        "gastritis": { "v": "evitar", "porcion": "—", "nota": "Ahumados, longaniza y fritura en comilona larga: grasa y condimentos fuertes juntos.", "fuente": "MINSAL, guías alimentarias" }
+      },
+      "reemplazos": {
+        "hipertension": ["Cazuela de ave con poca sal", "Pescado al horno con papas cocidas y ensalada"],
+        "renal": ["Cazuela con papa remojada en porción chica", "Pescado al horno con arroz"],
+        "dislipidemia": ["Cazuela de ave sin piel", "Pescado a la plancha con ensalada"]
       }
     },
     {
@@ -155,7 +201,14 @@
         "hipertension": { "v": "moderacion", "porcion": "1 a 2 unidades, ocasional", "nota": "El problema es la fritura y la sal de la masa más los aliños; no el zapallo.", "fuente": "OMS sodio / INTA" },
         "renal": { "v": "moderacion", "porcion": "1 unidad, ocasional", "nota": "El zapallo aporta potasio y la fritura no ayuda; ocasional y en porción chica.", "fuente": "MINSAL guía ERC" },
         "celiaquia": { "v": "evitar", "porcion": "—", "nota": "Harina de trigo frita en aceite compartido: doble barrera para un celíaco.", "fuente": "Ley 21.362 / Fundación Convivir" },
-        "dislipidemia": { "v": "evitar", "porcion": "—", "nota": "Fritura absorbida en masa: de lo peor para triglicéridos cuando es frecuente.", "fuente": "MINSAL, guías alimentarias" }
+        "dislipidemia": { "v": "evitar", "porcion": "—", "nota": "Fritura absorbida en masa: de lo peor para triglicéridos cuando es frecuente.", "fuente": "MINSAL, guías alimentarias" },
+        "higado_graso": { "v": "evitar", "porcion": "—", "nota": "Fritura en masa refinada; la versión pasada suma chancaca (azúcar pura): doble carga para el hígado.", "fuente": "MINSAL, guías alimentarias" },
+        "gastritis": { "v": "evitar", "porcion": "—", "nota": "Fritura pura: de lo que más ardor y pesadez da con la mucosa irritada.", "fuente": "MINSAL, guías alimentarias" }
+      },
+      "reemplazos": {
+        "diabetes": ["Pan integral tostado con palta", "Zapallo al horno en trozos"],
+        "celiaquia": ["Sopaipillas caseras con harina sin gluten y aceite exclusivo", "Chipá casero (almidón de mandioca y queso)"],
+        "dislipidemia": ["Zapallo al horno en trozos", "Versión horneada, ocasional y chica"]
       }
     },
     {
@@ -167,7 +220,13 @@
         "hipertension": { "v": "si", "porcion": "1 vaso", "nota": "Bajo en sodio; aquí el cuidado es el azúcar, no la presión.", "fuente": "OMS sodio" },
         "renal": { "v": "moderacion", "porcion": "½ vaso", "nota": "El huesillo es fruta deshidratada: concentra potasio y azúcar en poco volumen.", "fuente": "MINSAL guía ERC" },
         "celiaquia": { "v": "evitar", "porcion": "—", "nota": "Dato clave: el mote es trigo pelado, NO maíz. Contiene gluten y pocos lo saben.", "fuente": "Ley 21.362 / Fundación Convivir" },
-        "dislipidemia": { "v": "moderacion", "porcion": "1 vaso chico", "nota": "El azúcar del jugo sube triglicéridos; pedirlo con poca o sin azúcar.", "fuente": "OMS azúcares libres" }
+        "dislipidemia": { "v": "moderacion", "porcion": "1 vaso chico", "nota": "El azúcar del jugo sube triglicéridos; pedirlo con poca o sin azúcar.", "fuente": "OMS azúcares libres" },
+        "higado_graso": { "v": "evitar", "porcion": "—", "nota": "El azúcar añadida (sacarosa = glucosa + fructosa) es de lo que más se asocia a grasa en el hígado; la fructosa se procesa ahí.", "fuente": "OMS, azúcares libres" },
+        "gastritis": { "v": "moderacion", "porcion": "½ vaso", "nota": "No es un irritante clásico, pero el azúcar alta y el frío pueden molestar en crisis; depende de la persona.", "fuente": "ACG/CAG, guía de dispepsia" }
+      },
+      "reemplazos": {
+        "diabetes": ["Durazno al jugo con agua, sin azúcar añadida", "Agua helada con fruta picada"],
+        "celiaquia": ["El huesillo con su jugo, sin el mote (que es trigo)", "Duraznos en conserva al jugo con agua"]
       }
     },
     {
@@ -179,7 +238,9 @@
         "hipertension": { "v": "si", "porcion": "¼ a ½ unidad", "nota": "Muy rica en potasio, mineral que ayuda a contrarrestar el efecto del sodio en la presión.", "fuente": "MINSAL/OMS, patrón DASH" },
         "renal": { "v": "moderacion", "porcion": "¼ unidad", "nota": "Ese mismo potasio (485 mg/100 g) es el que se restringe en ERC: porción chica y contada.", "fuente": "MINSAL guía ERC / INTA" },
         "celiaquia": { "v": "si", "porcion": "¼ a ½ unidad", "nota": "Fruta fresca sin gluten; aliada para reemplazar la palta del completo en versión casera sin pan.", "fuente": "Fundación Convivir" },
-        "dislipidemia": { "v": "si", "porcion": "¼ a ½ unidad", "nota": "Grasa monoinsaturada que ayuda al perfil de colesterol cuando reemplaza mayo o mantequilla.", "fuente": "MINSAL, guías alimentarias" }
+        "dislipidemia": { "v": "si", "porcion": "¼ a ½ unidad", "nota": "Grasa monoinsaturada que ayuda al perfil de colesterol cuando reemplaza mayo o mantequilla.", "fuente": "MINSAL, guías alimentarias" },
+        "higado_graso": { "v": "si", "porcion": "¼ a ½ unidad", "nota": "Grasa monoinsaturada que reemplaza bien a mayo o mantequilla; calza con el patrón tipo mediterráneo.", "fuente": "MINSAL, guías alimentarias" },
+        "gastritis": { "v": "si", "porcion": "¼ a ½ unidad", "nota": "Suele tolerarse bien; su grasa es buena, aunque en crisis aguda conviene porción chica.", "fuente": "ACG/CAG, guía de dispepsia" }
       }
     },
     {
@@ -191,7 +252,9 @@
         "hipertension": { "v": "si", "porcion": "1 unidad", "nota": "Casera es baja en sodio; la sal se controla en la preparación.", "fuente": "OMS sodio / INTA" },
         "renal": { "v": "moderacion", "porcion": "1 unidad", "nota": "El choclo aporta potasio moderado; cuenta dentro del total del día.", "fuente": "MINSAL guía ERC" },
         "celiaquia": { "v": "si", "porcion": "1 unidad", "nota": "La receta tradicional (choclo, albahaca, cebolla) no lleva harina; verificar rellenos y cocina compartida.", "fuente": "Fundación Convivir" },
-        "dislipidemia": { "v": "moderacion", "porcion": "1 unidad", "nota": "Lleva manteca o aceite en la pasta; una unidad entra bien en el día.", "fuente": "MINSAL, guías alimentarias" }
+        "dislipidemia": { "v": "moderacion", "porcion": "1 unidad", "nota": "Lleva manteca o aceite en la pasta; una unidad entra bien en el día.", "fuente": "MINSAL, guías alimentarias" },
+        "higado_graso": { "v": "moderacion", "porcion": "1 unidad", "nota": "Lleva manteca o aceite en la pasta de choclo; una unidad entra bien en el día.", "fuente": "MINSAL, guías alimentarias" },
+        "gastritis": { "v": "moderacion", "porcion": "1 unidad", "nota": "La pasta lleva manteca o aceite; casera y en porción moderada suele entrar bien.", "fuente": "ACG/CAG, guía de dispepsia" }
       }
     },
     {
@@ -203,7 +266,15 @@
         "hipertension": { "v": "evitar", "porcion": "—", "nota": "Sal sobre fritura más vienesas o carne salada: sodio de sobra para todo el día.", "fuente": "OMS sodio / INTA" },
         "renal": { "v": "evitar", "porcion": "—", "nota": "Potasio de la papa frita + sodio + proteína en exceso: triple carga para el riñón.", "fuente": "MINSAL guía ERC" },
         "celiaquia": { "v": "moderacion", "porcion": "1 porción", "nota": "Los ingredientes no llevan gluten, pero la freidora compartida con empanados contamina: solo en local con freidora exclusiva.", "fuente": "Fundación Convivir" },
-        "dislipidemia": { "v": "evitar", "porcion": "—", "nota": "Fritura + grasa de carne y huevo en porción gigante: enemiga directa de los triglicéridos.", "fuente": "MINSAL, guías alimentarias" }
+        "dislipidemia": { "v": "evitar", "porcion": "—", "nota": "Fritura + grasa de carne y huevo en porción gigante: enemiga directa de los triglicéridos.", "fuente": "MINSAL, guías alimentarias" },
+        "higado_graso": { "v": "evitar", "porcion": "—", "nota": "Fritura + grasa de carne, vienesa y huevo en porción gigante: lo contrario de lo que necesita un hígado con grasa.", "fuente": "MINSAL, guías alimentarias" },
+        "gastritis": { "v": "evitar", "porcion": "—", "nota": "Fritura más grasa de carne y huevo en porción grande: pesadez garantizada.", "fuente": "MINSAL, guías alimentarias" }
+      },
+      "reemplazos": {
+        "diabetes": ["Carne a la plancha con papas cocidas porción medida y huevo pochado"],
+        "hipertension": ["Papas al horno con poca sal + carne a la plancha"],
+        "renal": ["Carne tamaño palma con arroz y zapallo italiano"],
+        "dislipidemia": ["Papas al horno con carne magra y huevo pochado, porción chica"]
       }
     },
     {
@@ -215,7 +286,14 @@
         "hipertension": { "v": "evitar", "porcion": "—", "nota": "Sal añadida sobre fritura: en locales la dosis de sodio es imposible de medir.", "fuente": "OMS sodio" },
         "renal": { "v": "evitar", "porcion": "—", "nota": "Papa = potasio alto, más sal añadida: la combinación que la pauta renal más restringe.", "fuente": "MINSAL guía ERC" },
         "celiaquia": { "v": "moderacion", "porcion": "1 porción", "nota": "La papa no tiene gluten; el riesgo es la freidora compartida con productos empanados.", "fuente": "Fundación Convivir" },
-        "dislipidemia": { "v": "evitar", "porcion": "—", "nota": "Fritura frecuente = triglicéridos altos; al horno o cocidas cambian de categoría.", "fuente": "MINSAL, guías alimentarias" }
+        "dislipidemia": { "v": "evitar", "porcion": "—", "nota": "Fritura frecuente = triglicéridos altos; al horno o cocidas cambian de categoría.", "fuente": "MINSAL, guías alimentarias" },
+        "higado_graso": { "v": "evitar", "porcion": "—", "nota": "Fritura frecuente = más grasa hepática; al horno o cocidas cambian de categoría.", "fuente": "MINSAL, guías alimentarias" },
+        "gastritis": { "v": "evitar", "porcion": "—", "nota": "Fritura: de lo primero que se corta con gastritis, junto al alcohol y el ají.", "fuente": "MINSAL, guías alimentarias" }
+      },
+      "reemplazos": {
+        "hipertension": ["Papas al horno con cáscara y poca sal", "Papas cocidas con pebre sin sal"],
+        "renal": ["Arroz o zapallo italiano salteado como acompañamiento"],
+        "dislipidemia": ["Papas al horno con romero", "Puré de zapallo italiano con poco aceite"]
       }
     },
     {
@@ -227,7 +305,13 @@
         "hipertension": { "v": "moderacion", "porcion": "ocasional", "nota": "El exceso de azúcar también se asocia a mayor presión arterial; la versión cero no aporta sodio relevante.", "fuente": "OMS/MINSAL, guías alimentarias" },
         "renal": { "v": "moderacion", "porcion": "ocasional", "nota": "Las colas llevan fosfatos añadidos (fósforo de rápida absorción), que se restringe en ERC.", "fuente": "MINSAL guía ERC" },
         "celiaquia": { "v": "si", "porcion": "—", "nota": "No contienen gluten; el problema de estas bebidas es el azúcar, no la celiaquía.", "fuente": "Fundación Convivir" },
-        "dislipidemia": { "v": "evitar", "porcion": "—", "nota": "El azúcar líquido es el primer recorte cuando los triglicéridos están altos.", "fuente": "OMS azúcares libres / MINSAL" }
+        "dislipidemia": { "v": "evitar", "porcion": "—", "nota": "El azúcar líquido es el primer recorte cuando los triglicéridos están altos.", "fuente": "OMS azúcares libres / MINSAL" },
+        "higado_graso": { "v": "evitar", "porcion": "—", "nota": "Azúcar líquida de absorción inmediata: es el primer recorte en hígado graso, antes que cualquier comida sólida.", "fuente": "OMS, azúcares libres" },
+        "gastritis": { "v": "moderacion", "porcion": "ocasional", "nota": "El gas distiende el estómago y las colas son ácidas: pueden aumentar el ardor en algunas personas.", "fuente": "ACG/CAG, guía de dispepsia" }
+      },
+      "reemplazos": {
+        "diabetes": ["Agua mineral con gas y rodaja de limón", "Té helado casero sin azúcar"],
+        "dislipidemia": ["Agua con hierba luisa o menta", "Agua mineral con gas"]
       }
     },
     {
@@ -239,7 +323,9 @@
         "hipertension": { "v": "si", "porcion": "1 vaso sin azúcar añadida", "nota": "Sin azúcar agregada y con pulpa es compatible; la fruta entera siempre gana.", "fuente": "MINSAL, guías alimentarias" },
         "renal": { "v": "moderacion", "porcion": "½ vaso", "nota": "El jugo concentra el potasio de varias frutas en un vaso: porción chica y fruta baja en potasio.", "fuente": "MINSAL guía ERC" },
         "celiaquia": { "v": "si", "porcion": "1 vaso", "nota": "Fruta natural sin gluten; sin restricción por celiaquía.", "fuente": "Fundación Convivir" },
-        "dislipidemia": { "v": "moderacion", "porcion": "½ a 1 vaso", "nota": "Sin fibra el azúcar de la fruta pega más fuerte en triglicéridos; mejor la fruta entera.", "fuente": "OMS azúcares libres" }
+        "dislipidemia": { "v": "moderacion", "porcion": "½ a 1 vaso", "nota": "Sin fibra el azúcar de la fruta pega más fuerte en triglicéridos; mejor la fruta entera.", "fuente": "OMS azúcares libres" },
+        "higado_graso": { "v": "moderacion", "porcion": "½ vaso", "nota": "Aunque sea natural, la OMS cuenta el azúcar del jugo como azúcar libre; la fruta entera con fibra es siempre mejor.", "fuente": "OMS, azúcares libres" },
+        "gastritis": { "v": "moderacion", "porcion": "½ vaso", "nota": "Depende de la fruta: los cítricos (naranja, limón) son ácidos y pueden irritar; papaya o plátano suelen tolerarse mejor.", "fuente": "ACG/CAG, guía de dispepsia" }
       }
     },
     {
@@ -251,7 +337,9 @@
         "hipertension": { "v": "si", "porcion": "1 a 2 tazas descremada", "nota": "Lácteos bajos en grasa son parte del patrón DASH recomendado para la presión.", "fuente": "MINSAL/OMS, patrón DASH" },
         "renal": { "v": "moderacion", "porcion": "½ a 1 taza según etapa", "nota": "Proteína, fósforo y potasio en un solo vaso: en ERC la cantidad la fija la pauta.", "fuente": "MINSAL guía ERC" },
         "celiaquia": { "v": "si", "porcion": "1 taza", "nota": "La leche natural no tiene gluten; revisar solo las saborizadas o con cereal.", "fuente": "Fundación Convivir" },
-        "dislipidemia": { "v": "si", "porcion": "1 a 2 tazas descremada", "nota": "Descremada mantiene el aporte de calcio y proteína sin la grasa saturada de la entera.", "fuente": "MINSAL, guías alimentarias" }
+        "dislipidemia": { "v": "si", "porcion": "1 a 2 tazas descremada", "nota": "Descremada mantiene el aporte de calcio y proteína sin la grasa saturada de la entera.", "fuente": "MINSAL, guías alimentarias" },
+        "higado_graso": { "v": "si", "porcion": "1 a 2 tazas descremada", "nota": "Descremada aporta proteína y calcio sin la grasa saturada de la entera.", "fuente": "MINSAL, guías alimentarias" },
+        "gastritis": { "v": "moderacion", "porcion": "1 taza, ver tolerancia", "nota": "Evidencia mixta: alivia al momento, pero la proteína y el calcio estimulan ácido después; algunos la toleran mal.", "fuente": "ACG/CAG, guía de dispepsia" }
       }
     },
     {
@@ -263,7 +351,9 @@
         "hipertension": { "v": "moderacion", "porcion": "1 lámina delgada", "nota": "Los quesos madurados concentran sodio; quesillo o fresco son la mejor versión.", "fuente": "OMS sodio / INTA" },
         "renal": { "v": "moderacion", "porcion": "1 porción chica (20–30 g)", "nota": "Sodio + fósforo + proteína concentrados: porción chica y preferir frescos.", "fuente": "MINSAL guía ERC" },
         "celiaquia": { "v": "si", "porcion": "1 lámina", "nota": "Los quesos puros no tienen gluten; revisar solo los saborizados o con aditivos.", "fuente": "Fundación Convivir" },
-        "dislipidemia": { "v": "moderacion", "porcion": "1 lámina o 30 g", "nota": "Grasa saturada alta: porción chica y no todos los días si el LDL está alto.", "fuente": "MINSAL, guías alimentarias" }
+        "dislipidemia": { "v": "moderacion", "porcion": "1 lámina o 30 g", "nota": "Grasa saturada alta: porción chica y no todos los días si el LDL está alto.", "fuente": "MINSAL, guías alimentarias" },
+        "higado_graso": { "v": "moderacion", "porcion": "1 lámina o 30 g", "nota": "Grasa saturada concentrada: porción chica y no todos los días.", "fuente": "MINSAL, guías alimentarias" },
+        "gastritis": { "v": "moderacion", "porcion": "1 lámina", "nota": "La grasa retrasa el vaciamiento gástrico; el fresco es la versión más suave.", "fuente": "ACG/CAG, guía de dispepsia" }
       }
     },
     {
@@ -275,7 +365,9 @@
         "hipertension": { "v": "si", "porcion": "1 plato", "nota": "Guiso casero bajo en sodio si se controla la sal; el charqui salado es la excepción a cuidar.", "fuente": "OMS sodio / MINSAL" },
         "renal": { "v": "moderacion", "porcion": "1 plato chico, papa remojada", "nota": "Papa, zapallo y porotos juntos suman mucho potasio; remojo de la papa y porción chica.", "fuente": "MINSAL guía ERC" },
         "celiaquia": { "v": "si", "porcion": "1 plato", "nota": "Ingredientes naturalmente sin gluten; verificar caldos en cubo o aliños preparados.", "fuente": "Fundación Convivir" },
-        "dislipidemia": { "v": "si", "porcion": "1 plato", "nota": "Con carne magra y poco aceite es un guiso magro y con fibra.", "fuente": "MINSAL, guías alimentarias" }
+        "dislipidemia": { "v": "si", "porcion": "1 plato", "nota": "Con carne magra y poco aceite es un guiso magro y con fibra.", "fuente": "MINSAL, guías alimentarias" },
+        "higado_graso": { "v": "si", "porcion": "1 plato", "nota": "Guiso casero con carne magra, verduras y legumbre: magro y con fibra.", "fuente": "MINSAL, guías alimentarias" },
+        "gastritis": { "v": "si", "porcion": "1 plato", "nota": "Guiso suave de verduras y carne magra, sin ají: bien tolerado.", "fuente": "MINSAL, guías alimentarias" }
       }
     },
     {
@@ -287,7 +379,9 @@
         "hipertension": { "v": "si", "porcion": "1 plato", "nota": "Caldo casero con verduras: bajo en sodio si no se le agrega sal en la mesa.", "fuente": "OMS sodio / MINSAL" },
         "renal": { "v": "moderacion", "porcion": "1 plato, papa remojada", "nota": "Misma lógica de la cazuela: el potasio de papa y zapallo se baja con remojo previo.", "fuente": "MINSAL guía ERC" },
         "celiaquia": { "v": "si", "porcion": "1 plato", "nota": "Sin gluten por naturaleza; solo verificar caldos concentrados.", "fuente": "Fundación Convivir" },
-        "dislipidemia": { "v": "si", "porcion": "1 plato", "nota": "Con carne magra es un caldo magro y completo.", "fuente": "MINSAL, guías alimentarias" }
+        "dislipidemia": { "v": "si", "porcion": "1 plato", "nota": "Con carne magra es un caldo magro y completo.", "fuente": "MINSAL, guías alimentarias" },
+        "higado_graso": { "v": "si", "porcion": "1 plato", "nota": "Caldo casero magro con verduras; sin grasa añadida es un plato liviano y completo.", "fuente": "MINSAL, guías alimentarias" },
+        "gastritis": { "v": "si", "porcion": "1 plato", "nota": "Caldo casero suave sin irritantes: entra bien incluso en semanas de molestia.", "fuente": "MINSAL, guías alimentarias" }
       }
     },
     {
@@ -299,7 +393,9 @@
         "hipertension": { "v": "moderacion", "porcion": "2 a 3 cucharadas", "nota": "El pebre lleva sal; en sí es sano, pero no es libre si la presión está alta.", "fuente": "OMS sodio" },
         "renal": { "v": "si", "porcion": "2 a 3 cucharadas", "nota": "En porción de aliño el potasio del tomate es bajo; controlar la sal.", "fuente": "MINSAL guía ERC" },
         "celiaquia": { "v": "si", "porcion": "libre", "nota": "Verduras, cilantro y ají: sin gluten. Aliado para condimentar sin riesgo.", "fuente": "Fundación Convivir" },
-        "dislipidemia": { "v": "si", "porcion": "libre", "nota": "Sin grasa y con verduras: el aliño que sí conviene.", "fuente": "MINSAL, guías alimentarias" }
+        "dislipidemia": { "v": "si", "porcion": "libre", "nota": "Sin grasa y con verduras: el aliño que sí conviene.", "fuente": "MINSAL, guías alimentarias" },
+        "higado_graso": { "v": "si", "porcion": "libre", "nota": "Verduras frescas sin grasa ni azúcar: aliño libre también para el hígado.", "fuente": "MINSAL, guías alimentarias" },
+        "gastritis": { "v": "evitar", "porcion": "—", "nota": "Ají + cebolla cruda + limón o vinagre: el trío irritante clásico. Algunos lo toleran fuera de crisis; depende de la persona.", "fuente": "ACG/CAG, guía de dispepsia" }
       }
     },
     {
@@ -311,7 +407,9 @@
         "hipertension": { "v": "si", "porcion": "1 plato", "nota": "Potasio del tomate sin sodio: la combinación que la presión agradece. Aliñar con poca sal.", "fuente": "MINSAL/OMS, patrón DASH" },
         "renal": { "v": "si", "porcion": "1 plato chico", "nota": "Un tomate al día entra bien en la mayoría de las pautas; en potasio muy restringido, media unidad.", "fuente": "MINSAL guía ERC" },
         "celiaquia": { "v": "si", "porcion": "1 plato", "nota": "Sin gluten y sin riesgo: de lo más seguro para pedir fuera.", "fuente": "Fundación Convivir" },
-        "dislipidemia": { "v": "si", "porcion": "1 plato", "nota": "Sin grasa y con fibra: acompañamiento base del patrón cardiosaludable.", "fuente": "MINSAL, guías alimentarias" }
+        "dislipidemia": { "v": "si", "porcion": "1 plato", "nota": "Sin grasa y con fibra: acompañamiento base del patrón cardiosaludable.", "fuente": "MINSAL, guías alimentarias" },
+        "higado_graso": { "v": "si", "porcion": "1 plato", "nota": "Verduras sin grasa: acompañamiento base del patrón que ayuda a bajar la grasa hepática.", "fuente": "MINSAL, guías alimentarias" },
+        "gastritis": { "v": "moderacion", "porcion": "1 plato chico, sin ají", "nota": "El tomate es ácido y la cebolla cruda puede molestar; sin ají y con cebolla lavada baja harto el impacto.", "fuente": "ACG/CAG, guía de dispepsia" }
       }
     },
     {
@@ -323,7 +421,9 @@
         "hipertension": { "v": "si", "porcion": "1 a 2 unidades", "nota": "Potasio sin sodio; las salsas de tomate envasadas son otra historia (revisar sellos).", "fuente": "MINSAL/OMS, patrón DASH" },
         "renal": { "v": "moderacion", "porcion": "1 unidad", "nota": "Potasio moderado: fresco entra en la pauta; purés y salsas concentradas suman mucho más.", "fuente": "MINSAL guía ERC" },
         "celiaquia": { "v": "si", "porcion": "libre", "nota": "Fruta fresca sin gluten.", "fuente": "Fundación Convivir" },
-        "dislipidemia": { "v": "si", "porcion": "libre", "nota": "Sin grasa, con licopeno: libre en el patrón cardiosaludable.", "fuente": "MINSAL, guías alimentarias" }
+        "dislipidemia": { "v": "si", "porcion": "libre", "nota": "Sin grasa, con licopeno: libre en el patrón cardiosaludable.", "fuente": "MINSAL, guías alimentarias" },
+        "higado_graso": { "v": "si", "porcion": "libre", "nota": "Verdura fresca sin grasa ni azúcar: libre.", "fuente": "MINSAL, guías alimentarias" },
+        "gastritis": { "v": "moderacion", "porcion": "1 unidad, ver tolerancia", "nota": "Ácido por naturaleza: a algunos no les hace nada, a otros les da ardor. La evidencia es individual.", "fuente": "ACG/CAG, guía de dispepsia" }
       }
     },
     {
@@ -335,7 +435,9 @@
         "hipertension": { "v": "si", "porcion": "libre", "nota": "Bajo en sodio y liviano: verdura de base para el patrón DASH.", "fuente": "MINSAL/OMS, patrón DASH" },
         "renal": { "v": "si", "porcion": "1 taza cocido", "nota": "De las verduras más bajas en potasio: la que sí se repite en pautas renales.", "fuente": "MINSAL guía ERC" },
         "celiaquia": { "v": "si", "porcion": "libre", "nota": "Verdura fresca sin gluten; buena base para tallarines de zapallito caseros.", "fuente": "Fundación Convivir" },
-        "dislipidemia": { "v": "si", "porcion": "libre", "nota": "Sin grasa y con fibra: libre.", "fuente": "MINSAL, guías alimentarias" }
+        "dislipidemia": { "v": "si", "porcion": "libre", "nota": "Sin grasa y con fibra: libre.", "fuente": "MINSAL, guías alimentarias" },
+        "higado_graso": { "v": "si", "porcion": "libre", "nota": "Verdura liviana que rellena el plato sin sumar grasa ni azúcar.", "fuente": "MINSAL, guías alimentarias" },
+        "gastritis": { "v": "si", "porcion": "1 taza cocido", "nota": "De las verduras más suaves y mejor toleradas; cocido entra incluso en pautas de crisis.", "fuente": "MINSAL, guías alimentarias" }
       }
     },
     {
@@ -347,7 +449,9 @@
         "hipertension": { "v": "moderacion", "porcion": "1, con poca sal en la carne", "nota": "Pan + carne salteada con sal + mayo: pedir con poca sal y con palta en vez de mayo.", "fuente": "OMS sodio / INTA" },
         "renal": { "v": "moderacion", "porcion": "carne tamaño palma de la mano", "nota": "Proteína completa: la porción es lo que manda en ERC; el pan suma sodio.", "fuente": "MINSAL guía ERC" },
         "celiaquia": { "v": "evitar", "porcion": "—", "nota": "El pan es de trigo; la carne sola a la plancha con ensalada es la adaptación segura (plancha sin compartir con panes).", "fuente": "Fundación Convivir" },
-        "dislipidemia": { "v": "si", "porcion": "1, corte magro a la plancha", "nota": "Corte magro (lomo liso, filete) a la plancha es proteína magra; la mayo es lo que sube la grasa.", "fuente": "MINSAL, guías alimentarias" }
+        "dislipidemia": { "v": "si", "porcion": "1, corte magro a la plancha", "nota": "Corte magro (lomo liso, filete) a la plancha es proteína magra; la mayo es lo que sube la grasa.", "fuente": "MINSAL, guías alimentarias" },
+        "higado_graso": { "v": "moderacion", "porcion": "1, corte magro a la plancha", "nota": "El corte magro entra; lo que pesa es el pan refinado y la mayo. Con palta y sin mayo queda mejor.", "fuente": "MINSAL, guías alimentarias" },
+        "gastritis": { "v": "moderacion", "porcion": "1, carne magra a la plancha", "nota": "La carne magra entra; la mayo, la fritura y el ají son el problema.", "fuente": "ACG/CAG, guía de dispepsia" }
       }
     },
     {
@@ -359,7 +463,17 @@
         "hipertension": { "v": "evitar", "porcion": "—", "nota": "El alcohol sube la presión arterial de forma dosis-dependiente; la OMS recomienda reducirlo al mínimo.", "fuente": "OMS, alcohol y presión arterial" },
         "renal": { "v": "evitar", "porcion": "—", "nota": "Alcohol + azúcar + líquido en volumen grande: todo lo que la pauta renal limita, en un solo vaso.", "fuente": "MINSAL guía ERC" },
         "celiaquia": { "v": "moderacion", "porcion": "1 vaso", "nota": "Sus ingredientes típicos no llevan gluten, pero el problema real es el alcohol y el azúcar, no la celiaquía.", "fuente": "Fundación Convivir / OMS alcohol" },
-        "dislipidemia": { "v": "evitar", "porcion": "—", "nota": "Alcohol + azúcar es la fórmula directa para subir triglicéridos.", "fuente": "OMS azúcares libres / alcohol" }
+        "dislipidemia": { "v": "evitar", "porcion": "—", "nota": "Alcohol + azúcar es la fórmula directa para subir triglicéridos.", "fuente": "OMS azúcares libres / alcohol" },
+        "higado_graso": { "v": "evitar", "porcion": "—", "nota": "Alcohol + azúcar: el alcohol se procesa en el hígado y con hígado graso la recomendación es evitarlo.", "fuente": "OMS, alcohol" },
+        "gastritis": { "v": "evitar", "porcion": "—", "nota": "El alcohol irrita directamente la mucosa gástrica; con gastritis es de lo primero a suspender.", "fuente": "OMS, alcohol" }
+      },
+      "reemplazos": {
+        "diabetes": ["Agua mineral con rodajas de piña natural"],
+        "hipertension": ["Agua mineral con fruta picada sin azúcar"],
+        "renal": ["Agua mineral con fruta picada sin azúcar"],
+        "dislipidemia": ["Agua mineral con fruta picada sin azúcar"],
+        "higado_graso": ["Agua mineral con rodaja de pepino o hierba luisa"],
+        "gastritis": ["Agua sin gas, o jugo de fruta no cítrica diluido"]
       }
     },
     {
@@ -371,7 +485,181 @@
         "hipertension": { "v": "moderacion", "porcion": "1 cucharadita, ocasional", "nota": "Bajo en sodio; el límite aquí lo pone el azúcar y el peso, no la presión directamente.", "fuente": "OMS azúcares libres" },
         "renal": { "v": "moderacion", "porcion": "1 cucharadita, ocasional", "nota": "Lácteo concentrado: aporta fósforo y azúcar en poco volumen; cucharadita, no cucharada.", "fuente": "MINSAL guía ERC" },
         "celiaquia": { "v": "si", "porcion": "1 cucharada", "nota": "El manjar tradicional (leche + azúcar) no lleva gluten; revisar versiones saborizadas o rellenos industriales.", "fuente": "Fundación Convivir" },
-        "dislipidemia": { "v": "evitar", "porcion": "—", "nota": "Azúcar concentrada + grasa de la leche: de lo primero a recortar con triglicéridos altos.", "fuente": "OMS azúcares libres / MINSAL" }
+        "dislipidemia": { "v": "evitar", "porcion": "—", "nota": "Azúcar concentrada + grasa de la leche: de lo primero a recortar con triglicéridos altos.", "fuente": "OMS azúcares libres / MINSAL" },
+        "higado_graso": { "v": "evitar", "porcion": "—", "nota": "Azúcar concentrada con grasa láctea: de lo primero a recortar cuando hay grasa en el hígado.", "fuente": "OMS, azúcares libres" },
+        "gastritis": { "v": "moderacion", "porcion": "1 cucharadita", "nota": "El azúcar no es irritante clásico, pero los dulces muy concentrados pueden pesar en crisis.", "fuente": "ACG/CAG, guía de dispepsia" }
+      },
+      "reemplazos": {
+        "diabetes": ["Fruta natural picada", "Yogur natural sin azúcar con fruta"],
+        "dislipidemia": ["Yogur natural con fruta", "Fruta asada con canela"]
+      }
+    },
+    {
+      "id": "miel",
+      "nombre": "Miel",
+      "categoria": "Bebidas y dulces",
+      "patologias": {
+        "diabetes": { "v": "evitar", "porcion": "—", "nota": "Mito frecuente: para la OMS la miel cuenta como azúcar libre igual que el azúcar; 1 cucharada ya aporta ~17 g de carbohidratos.", "fuente": "OMS, azúcares libres" },
+        "hipertension": { "v": "moderacion", "porcion": "1 cucharadita", "nota": "Baja en sodio; aquí el límite lo pone el azúcar y el peso, no la presión directamente.", "fuente": "MINSAL, guías alimentarias" },
+        "renal": { "v": "moderacion", "porcion": "1 cucharadita", "nota": "Casi puro azúcar con poco potasio: en porción chica entra; el cuidado es el azúcar del día.", "fuente": "MINSAL, guías alimentarias" },
+        "celiaquia": { "v": "si", "porcion": "1 cucharada", "nota": "La miel pura no tiene gluten; revisar solo las versiones saborizadas o con aditivos.", "fuente": "Ley 21.362" },
+        "dislipidemia": { "v": "evitar", "porcion": "—", "nota": "Azúcar libre concentrada: con triglicéridos altos es de lo primero a recortar, igual que el azúcar.", "fuente": "OMS, azúcares libres" },
+        "higado_graso": { "v": "evitar", "porcion": "—", "nota": "Azúcar libre (con fructosa) que el hígado transforma en grasa: no es la alternativa «sana» al azúcar.", "fuente": "OMS, azúcares libres" },
+        "gastritis": { "v": "moderacion", "porcion": "1 cucharadita", "nota": "No es irritante clásico y muchos la toleran bien; el dulce muy concentrado puede pesar en crisis.", "fuente": "ACG/CAG, guía de dispepsia" }
+      },
+      "reemplazos": {
+        "diabetes": ["Fruta natural picada para endulzar el plato", "Yogur natural sin azúcar"],
+        "dislipidemia": ["Fruta fresca de postre", "Canela o vainilla para dar dulzor sin azúcar"],
+        "higado_graso": ["Fruta fresca de postre", "Canela para el té o la avena"]
+      }
+    },
+    {
+      "id": "avena",
+      "nombre": "Avena",
+      "categoria": "Panes y cereales",
+      "patologias": {
+        "diabetes": { "v": "si", "porcion": "½ taza cocida", "nota": "Su fibra (betaglucano) hace que el carbohidrato suba más lento la glicemia que el pan blanco.", "fuente": "MINSAL, guías alimentarias" },
+        "hipertension": { "v": "si", "porcion": "½ a 1 taza cocida", "nota": "Sin sodio natural y con fibra: calza con el patrón DASH para la presión.", "fuente": "DASH/MINSAL" },
+        "renal": { "v": "moderacion", "porcion": "½ taza cocida", "nota": "Más potasio y fósforo que el arroz: entra en porción medida según tu etapa.", "fuente": "MINSAL guía ERC" },
+        "celiaquia": { "v": "moderacion", "porcion": "solo avena certificada sin gluten", "nota": "La avena no tiene gluten por naturaleza, pero la común se contamina con trigo en cosecha y molino: solo certificada, y algunos celíacos además reaccionan a la avenina.", "fuente": "Ley 21.362 / Convivir" },
+        "dislipidemia": { "v": "si", "porcion": "½ a 1 taza cocida", "nota": "El betaglucano de la avena ayuda a bajar el colesterol LDL: de la evidencia más sólida en alimentación.", "fuente": "MINSAL/OMS, fibra y colesterol" },
+        "higado_graso": { "v": "si", "porcion": "½ a 1 taza cocida", "nota": "Fibra soluble que ayuda al peso y al perfil metabólico: buen desayuno base.", "fuente": "MINSAL, guías alimentarias" },
+        "gastritis": { "v": "si", "porcion": "½ taza bien cocida", "nota": "Cocida queda suave y es de lo mejor tolerado; cruda o en granola dura puede pesar en crisis.", "fuente": "ACG/CAG, guía de dispepsia" }
+      }
+    },
+    {
+      "id": "huevo",
+      "nombre": "Huevo",
+      "categoria": "Huevos",
+      "patologias": {
+        "diabetes": { "v": "si", "porcion": "1 a 2 unidades", "nota": "Sin carbohidratos: no mueve la glicemia; proteína que ayuda a la saciedad.", "fuente": "MINSAL, guías alimentarias" },
+        "hipertension": { "v": "si", "porcion": "1 a 2 unidades, cocido o pochado", "nota": "Bajo en sodio por naturaleza; la sal se controla en la preparación.", "fuente": "MINSAL, guías alimentarias" },
+        "renal": { "v": "moderacion", "porcion": "1 unidad", "nota": "Proteína de alto valor biológico, pero cuenta dentro del total del día; la yema aporta fósforo.", "fuente": "MINSAL guía ERC" },
+        "celiaquia": { "v": "si", "porcion": "1 a 2 unidades", "nota": "Naturalmente sin gluten; ojo solo con preparaciones que lleven pan o salsas con harina.", "fuente": "Ley 21.362" },
+        "dislipidemia": { "v": "moderacion", "porcion": "hasta 1 al día", "nota": "La evidencia actual es más permisiva que antes con el huevo: pesa más la grasa saturada del acompañamiento (mantequilla, tocino) que el huevo mismo.", "fuente": "OMS/MINSAL, grasa saturada" },
+        "higado_graso": { "v": "si", "porcion": "1 a 2 unidades, no fritos", "nota": "Proteína sin azúcar ni fritura: cocido, pochado o revuelto sin mantequilla entra bien.", "fuente": "MINSAL, guías alimentarias" },
+        "gastritis": { "v": "moderacion", "porcion": "1 unidad, cocido o pochado", "nota": "Cocido suele tolerarse bien; frito o en tortilla grasa puede pesar.", "fuente": "ACG/CAG, guía de dispepsia" }
+      }
+    },
+    {
+      "id": "chocolate-amargo",
+      "nombre": "Chocolate amargo (70% cacao o más)",
+      "categoria": "Bebidas y dulces",
+      "patologias": {
+        "diabetes": { "v": "moderacion", "porcion": "1 a 2 cuadros (10–20 g)", "nota": "A mayor cacao, menos azúcar: el 70% tiene cerca de la mitad del azúcar del chocolate con leche; sigue contando como dulce.", "fuente": "OMS, azúcares libres" },
+        "hipertension": { "v": "moderacion", "porcion": "1 a 2 cuadros", "nota": "Bajo en sodio; los flavanoles del cacao se estudian por su efecto en la presión, pero el aporte real es chico.", "fuente": "MINSAL, guías alimentarias" },
+        "renal": { "v": "moderacion", "porcion": "1 cuadro, ocasional", "nota": "El cacao es alto en potasio y fósforo: porción chica y ocasional.", "fuente": "MINSAL guía ERC" },
+        "celiaquia": { "v": "si", "porcion": "1 a 2 cuadros", "nota": "El chocolate puro no lleva gluten; revisar rellenos, galletas y la leyenda «puede contener trazas».", "fuente": "Ley 21.362" },
+        "dislipidemia": { "v": "moderacion", "porcion": "1 a 2 cuadros", "nota": "La grasa del cacao (esteárico) es de las menos malas, pero la porción manda por las calorías.", "fuente": "MINSAL, guías alimentarias" },
+        "higado_graso": { "v": "moderacion", "porcion": "1 a 2 cuadros", "nota": "El mejor candidato entre los dulces, pero sigue teniendo azúcar: porción chica y no diario.", "fuente": "OMS, azúcares libres" },
+        "gastritis": { "v": "moderacion", "porcion": "1 cuadro, ver tolerancia", "nota": "A algunas personas les da acidez o ardor (el cacao puede relajar la válvula del esófago); depende de la persona.", "fuente": "ACG/CAG, guía de dispepsia" }
+      }
+    },
+    {
+      "id": "helado",
+      "nombre": "Helado",
+      "categoria": "Bebidas y dulces",
+      "patologias": {
+        "diabetes": { "v": "moderacion", "porcion": "½ taza, ocasional", "nota": "½ taza de helado de crema aporta ~2 porciones de carbohidratos; los de agua tienen igual o más azúcar sin la grasa.", "fuente": "MINSAL, porciones de carbohidratos" },
+        "hipertension": { "v": "moderacion", "porcion": "½ taza", "nota": "Bajo en sodio; el límite es el azúcar y el peso.", "fuente": "MINSAL, guías alimentarias" },
+        "renal": { "v": "moderacion", "porcion": "½ taza", "nota": "Lácteo con fósforo y azúcar: porción chica contada dentro del día.", "fuente": "MINSAL guía ERC" },
+        "celiaquia": { "v": "moderacion", "porcion": "½ taza, sabores sin galleta", "nota": "El helado de crema puro no lleva gluten, pero conos, galletas y muchos rellenos sí; en heladería, las cucharas compartidas contaminan.", "fuente": "Ley 21.362 / Convivir" },
+        "dislipidemia": { "v": "evitar", "porcion": "—", "nota": "Azúcar + grasa de crema en un solo postre: combinación directa contra los triglicéridos.", "fuente": "OMS, azúcares libres" },
+        "higado_graso": { "v": "evitar", "porcion": "—", "nota": "Azúcar + grasa: el dulzor que más se transforma en grasa hepática cuando es frecuente.", "fuente": "OMS, azúcares libres" },
+        "gastritis": { "v": "moderacion", "porcion": "½ taza, fuera de crisis", "nota": "Frío + grasa + dulce: en crisis puede molestar; muchos lo toleran bien fuera de ellas.", "fuente": "ACG/CAG, guía de dispepsia" }
+      },
+      "reemplazos": {
+        "dislipidemia": ["Yogur natural con fruta picada", "Plátano congelado batido (helado casero de fruta)"],
+        "higado_graso": ["Yogur natural con fruta picada", "Plátano congelado batido (helado casero de fruta)"]
+      }
+    },
+    {
+      "id": "cerveza",
+      "nombre": "Cerveza",
+      "categoria": "Bebidas y dulces",
+      "patologias": {
+        "diabetes": { "v": "moderacion", "porcion": "1 lata chica, con comida", "nota": "El alcohol puede bajar la glicemia horas después (riesgo con insulina) y aporta carbohidratos: nunca en ayunas.", "fuente": "OMS, alcohol" },
+        "hipertension": { "v": "evitar", "porcion": "—", "nota": "El alcohol sube la presión de forma dosis-dependiente; la OMS recomienda reducirlo al mínimo.", "fuente": "OMS, alcohol" },
+        "renal": { "v": "evitar", "porcion": "—", "nota": "Alcohol + volumen de líquido: en ERC ambos se restringen según etapa; consulta tu pauta.", "fuente": "MINSAL guía ERC / OMS" },
+        "celiaquia": { "v": "evitar", "porcion": "—", "nota": "La cerveza tradicional es de cebada: contiene gluten. Solo son aptas las elaboradas con cereales sin gluten y certificadas.", "fuente": "Ley 21.362 / Convivir" },
+        "dislipidemia": { "v": "evitar", "porcion": "—", "nota": "El alcohol es de lo que más sube los triglicéridos; la cerveza además suma carbohidratos.", "fuente": "OMS, alcohol" },
+        "higado_graso": { "v": "evitar", "porcion": "—", "nota": "Se procesa en el hígado: con grasa hepática la recomendación es evitar el alcohol, no solo «tomar menos».", "fuente": "OMS, alcohol" },
+        "gastritis": { "v": "evitar", "porcion": "—", "nota": "Alcohol + gas: irrita la mucosa y distiende el estómago; de lo primero a suspender en crisis.", "fuente": "OMS, alcohol" }
+      },
+      "reemplazos": {
+        "hipertension": ["Agua mineral con gas y rodaja de limón", "Té helado casero sin azúcar"],
+        "renal": ["Agua en la cantidad de tu pauta, helada con limón"],
+        "celiaquia": ["Cerveza elaborada con cereales sin gluten (sorgo, arroz) y certificada", "Vino: uva fermentada, sin gluten"],
+        "dislipidemia": ["Agua mineral con gas y limón", "Té helado casero sin azúcar"],
+        "higado_graso": ["Agua mineral con gas y rodaja de limón", "Kombucha baja en azúcar, ocasional"],
+        "gastritis": ["Agua sin gas a temperatura ambiente"]
+      }
+    },
+    {
+      "id": "vino",
+      "nombre": "Vino",
+      "categoria": "Bebidas y dulces",
+      "patologias": {
+        "diabetes": { "v": "moderacion", "porcion": "1 copa, con la comida", "nota": "El seco aporta poco azúcar, pero el alcohol puede bajar la glicemia horas después; siempre con comida.", "fuente": "OMS, alcohol" },
+        "hipertension": { "v": "moderacion", "porcion": "1 copa, ocasional", "nota": "El mito del «vino bueno para el corazón» está en revisión: la OMS es clara en que el alcohol sube la presión y no hay dosis protectora.", "fuente": "OMS, alcohol" },
+        "renal": { "v": "moderacion", "porcion": "1 copa, ocasional", "nota": "Bajo en potasio y sodio; el límite es el alcohol y el líquido del día según tu etapa.", "fuente": "MINSAL guía ERC / OMS" },
+        "celiaquia": { "v": "si", "porcion": "1 copa", "nota": "El vino es uva fermentada: no tiene gluten. De lo poco alcohólico que un celíaco no necesita revisar.", "fuente": "Ley 21.362" },
+        "dislipidemia": { "v": "moderacion", "porcion": "1 copa, ocasional", "nota": "Menos carbohidratos que la cerveza, pero el alcohol igual sube triglicéridos si es frecuente.", "fuente": "OMS, alcohol" },
+        "higado_graso": { "v": "evitar", "porcion": "—", "nota": "Con hígado graso el alcohol se evita aunque sea vino «de calidad»: el hígado no distingue la cepa.", "fuente": "OMS, alcohol" },
+        "gastritis": { "v": "evitar", "porcion": "—", "nota": "Alcohol y además ácido: combinación irritante directa de la mucosa gástrica.", "fuente": "OMS, alcohol" }
+      },
+      "reemplazos": {
+        "higado_graso": ["Agua mineral con rodaja de pepino o hierba luisa"],
+        "gastritis": ["Agua sin gas, o jugo de fruta no cítrica diluido"]
+      }
+    },
+    {
+      "id": "quinoa",
+      "nombre": "Quinoa",
+      "categoria": "Panes y cereales",
+      "patologias": {
+        "diabetes": { "v": "si", "porcion": "½ a 1 taza cocida", "nota": "Índice glicémico más bajo que el arroz blanco y con proteína completa: buen reemplazo del acompañamiento.", "fuente": "MINSAL, guías alimentarias" },
+        "hipertension": { "v": "si", "porcion": "½ a 1 taza cocida", "nota": "Potasio y magnesio sin sodio: grano amigo de la presión.", "fuente": "DASH/MINSAL" },
+        "renal": { "v": "moderacion", "porcion": "½ taza cocida", "nota": "Más potasio y fósforo que el arroz: porción medida según etapa.", "fuente": "MINSAL guía ERC" },
+        "celiaquia": { "v": "si", "porcion": "½ a 1 taza cocida", "nota": "Pseudocereal naturalmente sin gluten: de los mejores reemplazos del trigo; enjuagar antes para quitar la saponina amarga.", "fuente": "Ley 21.362" },
+        "dislipidemia": { "v": "si", "porcion": "½ a 1 taza cocida", "nota": "Grano entero con fibra: reemplaza cereales refinados que suben triglicéridos.", "fuente": "MINSAL, guías alimentarias" },
+        "higado_graso": { "v": "si", "porcion": "½ a 1 taza cocida", "nota": "Grano entero con fibra y proteína: calza con el patrón que ayuda a bajar la grasa hepática.", "fuente": "MINSAL, guías alimentarias" },
+        "gastritis": { "v": "si", "porcion": "½ a 1 taza bien cocida", "nota": "Suave y bien tolerada; enjuagarla bien antes de cocer para eliminar la saponina, que puede amargar e irritar.", "fuente": "MINSAL, guías alimentarias" }
+      }
+    },
+    {
+      "id": "frutos-secos",
+      "nombre": "Frutos secos (nueces, almendras, maní)",
+      "categoria": "Frutos secos",
+      "patologias": {
+        "diabetes": { "v": "si", "porcion": "1 puñado chico (30 g)", "nota": "Casi sin carbohidratos y con grasa buena: la colación que no mueve la glicemia.", "fuente": "MINSAL, guías alimentarias" },
+        "hipertension": { "v": "si", "porcion": "30 g, naturales sin sal", "nota": "Potasio y magnesio que ayudan a la presión; los salados o garapiñados son otro alimento.", "fuente": "DASH/MINSAL" },
+        "renal": { "v": "moderacion", "porcion": "30 g, contados", "nota": "Altos en potasio y fósforo: puñado chico y contado dentro del día, según etapa.", "fuente": "MINSAL guía ERC" },
+        "celiaquia": { "v": "si", "porcion": "30 g, naturales", "nota": "Al natural no tienen gluten; revisar mixes con aderezos o saborizantes.", "fuente": "Ley 21.362" },
+        "dislipidemia": { "v": "si", "porcion": "30 g al día, naturales", "nota": "La evidencia los asocia a mejor perfil de colesterol cuando reemplazan snacks con grasa saturada.", "fuente": "MINSAL/OMS, grasas saludables" },
+        "higado_graso": { "v": "si", "porcion": "30 g, naturales", "nota": "Parte del patrón tipo mediterráneo que se recomienda en hígado graso; ojo con la porción por las calorías.", "fuente": "MINSAL, guías alimentarias" },
+        "gastritis": { "v": "moderacion", "porcion": "30 g, bien molidos o en mantequilla", "nota": "Enteros y con fibra pueden pesar en crisis; la mantequilla de maní natural suele tolerarse mejor.", "fuente": "ACG/CAG, guía de dispepsia" }
+      }
+    },
+    {
+      "id": "longaniza",
+      "nombre": "Longaniza",
+      "categoria": "Carnes",
+      "patologias": {
+        "diabetes": { "v": "moderacion", "porcion": "1 unidad chica, ocasional", "nota": "Sin carbohidratos, pero la grasa y el sodio mandan; el problema habitual es el pan y las papas que la acompañan.", "fuente": "MINSAL, guías alimentarias" },
+        "hipertension": { "v": "evitar", "porcion": "—", "nota": "Embutido curado: ~600–800 mg de sodio por 100 g, más nitratos. De lo más salado de la cocina chilena.", "fuente": "INTA/MINSAL, embutidos" },
+        "renal": { "v": "evitar", "porcion": "—", "nota": "Sodio + aditivos con fósforo + proteína concentrada: triple carga que la pauta renal restringe.", "fuente": "MINSAL guía ERC" },
+        "celiaquia": { "v": "moderacion", "porcion": "solo certificada", "nota": "Algunos embutidos usan gluten como aglutinante: leer el envase y buscar el sello «sin gluten».", "fuente": "Ley 21.362 / Convivir" },
+        "dislipidemia": { "v": "evitar", "porcion": "—", "nota": "De las carnes con más grasa saturada del plato chileno: enemiga directa del LDL.", "fuente": "MINSAL, guías alimentarias" },
+        "higado_graso": { "v": "evitar", "porcion": "—", "nota": "Carne procesada con grasa saturada: de lo que más se recomienda cortar en hígado graso.", "fuente": "MINSAL, guías alimentarias" },
+        "gastritis": { "v": "evitar", "porcion": "—", "nota": "Grasa + ahumado + especias fuertes: digestión lenta e irritante para la mucosa sensible.", "fuente": "MINSAL, guías alimentarias" }
+      },
+      "reemplazos": {
+        "hipertension": ["Chorizo de pollo casero con poca sal", "Carne magra a la plancha con pebre sin sal"],
+        "renal": ["Carne fresca en la porción de tu pauta"],
+        "dislipidemia": ["Pollo o pavo a la plancha con aliños"],
+        "higado_graso": ["Pollo o pavo a la plancha con aliños"],
+        "gastritis": ["Pollo desmenuzado suave, sin ahumados"]
       }
     }
   ]

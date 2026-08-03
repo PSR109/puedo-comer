@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#fbfaf7">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#14181d">
+<meta name="theme-color" content="#0d7a5f">
+<title>¿Puedo comer esto? — alimentos chilenos según tu condición</title>
+<meta name="description" content="¿Un diabético puede comer marraqueta? ¿Un celíaco, mote con huesillo? Veredicto educativo (sí / con moderación / evitar) de 30 alimentos y platos chilenos según diabetes, hipertensión, enfermedad renal, celiaquía y dislipidemia. Con porción, razón y fuente.">
+<link rel="canonical" href="https://psr109.github.io/puedo-comer/">
+<meta property="og:title" content="¿Puedo comer esto? — alimentos chilenos según tu condición">
+<meta property="og:description" content="Veredicto educativo de 30 alimentos chilenos según diabetes, hipertensión, enfermedad renal, celiaquía y dislipidemia. Con porción y fuente.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://psr109.github.io/puedo-comer/">
+<meta property="og:site_name" content="¿Puedo comer esto?">
+<meta property="og:locale" content="es_CL">
+<meta property="og:image" content="https://psr109.github.io/puedo-comer/img/icon-512.png">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://psr109.github.io/puedo-comer/#website",
+      "url": "https://psr109.github.io/puedo-comer/",
+      "name": "¿Puedo comer esto?",
+      "description": "Veredicto educativo de alimentos y platos chilenos según condición de salud: diabetes, hipertensión, enfermedad renal, celiaquía y dislipidemia.",
+      "inLanguage": "es-CL"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿La información de este sitio es consejo médico?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. Es contenido educativo basado en fuentes públicas (MINSAL, INTA, OMS) que resume la lógica de nutrientes de cada alimento — carbohidratos, sodio, potasio, gluten — según condición. Tu pauta personal la define tu nutricionista o médico tratante." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Un diabético puede comer marraqueta?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Con moderación: media unidad (unos 35 g) cuenta como 1,5 porciones de carbohidratos, porque es harina refinada de absorción rápida. El detalle completo está en la guía de marraqueta y diabetes." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿El mote con huesillo tiene gluten?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Sí: el mote es trigo pelado, no maíz. Es uno de los alimentos chilenos que más celíacos consumen sin saber que contiene gluten." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué significan los veredictos sí / con moderación / evitar?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Sí: el alimento calza con la lógica de la condición en porciones habituales. Con moderación: entra en la pauta con porción acotada o preparación ajustada. Evitar: su perfil de nutrientes (azúcar, sodio, potasio, gluten o grasa) choca directamente con la condición." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿El sitio funciona sin conexión?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Sí. Es una app web instalable (PWA): una vez visitado, el buscador y las guías quedan guardados en el teléfono y funcionan offline, pensado para consultar en el supermercado o comiendo fuera." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<link rel="stylesheet" href="estilo.css">
+<script src="app.js" defer></script>
+<script src="leads.js" defer></script>
+<script src="analytics.js" defer></script>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", function () { navigator.serviceWorker.register("sw.js"); });
+}
+</script>
+</head>
+<body>
+<header class="sitio">
+  <a href="./" class="marca"><svg class="logo" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M8.2 12.6l2.4 2.4 5-5.4" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>¿Puedo comer esto?</a>
+  <nav>
+    <a href="#guias">Guías</a>
+    <a href="comer-fuera-celiaco-chile.html">Celíacos</a>
+    <a href="sellos-alto-en-por-patologia.html">Sellos</a>
+  </nav>
+</header>
+<main>
+  <h1>¿Puedo comer esto?</h1>
+  <p class="sumario">El buscador que responde en chileno: escribe un alimento o plato típico, elige tu condición y obtén un veredicto educativo — <strong>sí</strong>, <strong>con moderación</strong> o <strong>evitar</strong> — con porción concreta y la razón de una línea.</p>
+  <p class="frescura">Base de 30 alimentos · revisada el 2026-08-03 · fuentes MINSAL, INTA y OMS</p>
+
+  <div class="aviso">
+    <strong>Contenido educativo, no consejo médico.</strong> Cada veredicto explica la lógica de nutrientes (carbohidratos, sodio, potasio, gluten) según la condición, con su fuente. No reemplaza tu pauta: <strong>consulta siempre a tu nutricionista o médico tratante</strong>.
+  </div>
+
+  <div class="buscador-fila">
+    <input type="search" id="buscador" placeholder="Marraqueta, porotos, mote con huesillo…" aria-label="Buscar alimento o plato chileno">
+    <select id="filtro-patologia" aria-label="Filtrar por condición">
+      <option value="">Todas las condiciones</option>
+      <option value="diabetes">Diabetes</option>
+      <option value="hipertension">Hipertensión</option>
+      <option value="renal">Enfermedad renal crónica</option>
+      <option value="celiaquia">Celiaquía</option>
+      <option value="dislipidemia">Dislipidemia</option>
+    </select>
+  </div>
+  <p class="sin-resultados" id="sin-resultados" hidden>No encontramos ese alimento en la base todavía. Prueba con otro nombre o revisa las guías de abajo.</p>
+  <div class="tarjetas" id="resultados"></div>
+
+  <div class="cta" id="guia-pdf">
+    <h3>Guía PDF del supermercado chileno según tu condición</h3>
+    <p>Estamos armando la guía imprimible para llevar al súper: qué sellos mirar según tu condición, reemplazos baratos de la pauta del CESFAM y lista de compras lista. Déjanos tu correo y te avisamos cuando salga.</p>
+    <form class="lead-form" data-lead data-guia="supermercado" data-cta="cta-guia-pdf">
+      <label class="hp" aria-hidden="true">No completar este campo: <input type="text" name="contact_time_x9" tabindex="-1" autocomplete="off"></label>
+      <input type="email" name="email" required placeholder="tu@correo.cl" aria-label="Tu correo electrónico">
+      <button type="submit">Avísame cuando salga</button>
+    </form>
+    <p class="boletin-estado" hidden></p>
+  </div>
+
+  <h2 id="guias">Guías por pregunta real</h2>
+  <p>Las dudas que la gente busca en Google, respondidas una por una con fuentes chilenas:</p>
+  <ul class="guias-lista">
+    <li><a href="marraqueta-y-diabetes.html">¿Un diabético puede comer marraqueta?</a> <span class="nota">— sí, pero la porción es la mitad de lo que crees.</span></li>
+    <li><a href="pan-y-hipertension.html">¿El pan sube la presión?</a> <span class="nota">— Chile come ~95 kg de pan al año por persona y es la mayor fuente de sal.</span></li>
+    <li><a href="porotos-y-enfermedad-renal.html">¿Puedo comer porotos con enfermedad renal?</a> <span class="nota">— depende de la etapa; el remojo cambia el veredicto.</span></li>
+    <li><a href="completo-y-celiaquia.html">¿El completo italiano tiene gluten?</a> <span class="nota">— el pan y la vienesa son doble riesgo.</span></li>
+    <li><a href="comer-fuera-celiaco-chile.html">Comer fuera siendo celíaco en Chile</a> <span class="nota">— el 51,5% de los celíacos chilenos tuvo una reacción comiendo fuera.</span></li>
+    <li><a href="sellos-alto-en-por-patologia.html">Cómo leer los sellos ALTO EN según tu condición</a> <span class="nota">— la Ley 20.606 traducida a cada patología.</span></li>
+    <li><a href="pauta-cesfam-al-carrito.html">De la pauta del CESFAM al carrito del súper</a> <span class="nota">— reemplazos baratos para que la pauta no quede en el cajón.</span></li>
+    <li><a href="once-saludable-diabetes.html">Once saludable para diabéticos</a> <span class="nota">— la comida más difícil del día, resuelta.</span></li>
+    <li><a href="bebidas-y-jugos-diabetes.html">Bebidas y jugos con diabetes</a> <span class="nota">— el jugo natural no es gratis: la OMS lo cuenta como azúcar libre.</span></li>
+    <li><a href="guia-supermercado-diabetico-chile.html">Guía del supermercado para diabéticos en Chile</a> <span class="nota">— pasillo por pasillo.</span></li>
+    <li><a href="comer-sano-barato-chile.html">Comer sano y barato en Chile</a> <span class="nota">— legumbres, feria y temporada: la pauta que sí se puede pagar.</span></li>
+    <li><a href="potasio-y-renal-alimentos-chilenos.html">Potasio y enfermedad renal: alimentos chilenos</a> <span class="nota">— cuáles suben y cuáles bajan el potasio del plato.</span></li>
+  </ul>
+
+  <h2>Por qué existe este sitio</h2>
+  <p>Porque las apps de nutrición te dan calorías, pero nadie responde «¿puedo comer X con MI enfermedad?» en términos chilenos. Y la necesidad es enorme:</p>
+  <ul>
+    <li><strong>12,2%</strong> de los adultos chilenos tiene diabetes (~1,86 millones de personas) y <strong>27,6%</strong> hipertensión (Encuesta Nacional de Salud, MINSAL).</li>
+    <li>El pan chileno llega a <strong>~830 mg de sodio por 100 g</strong> y comemos ~95 kg per cápita al año: es la mayor fuente de sal de la dieta (INTA/MINSAL).</li>
+    <li>El <strong>51,5%</strong> de los celíacos chilenos encuestados tuvo una reacción al comer fuera de casa (estudio Frontiers in Nutrition 2024, n=377).</li>
+    <li>Cerca del <strong>68%</strong> de los pacientes en consulta nutricional chilena no logra adherirse a la pauta — en parte porque nadie la traduce al carrito del súper.</li>
+  </ul>
+
+  <div class="faq">
+    <h2>Preguntas frecuentes</h2>
+    <details>
+      <summary>¿La información de este sitio es consejo médico?</summary>
+      <p>No. Es contenido educativo basado en fuentes públicas (MINSAL, INTA, OMS) que resume la lógica de nutrientes de cada alimento — carbohidratos, sodio, potasio, gluten — según condición. Tu pauta personal la define tu nutricionista o médico tratante.</p>
+    </details>
+    <details>
+      <summary>¿Un diabético puede comer marraqueta?</summary>
+      <p>Con moderación: media unidad (unos 35 g) cuenta como 1,5 porciones de carbohidratos, porque es harina refinada de absorción rápida. El detalle completo está en la <a href="marraqueta-y-diabetes.html">guía de marraqueta y diabetes</a>.</p>
+    </details>
+    <details>
+      <summary>¿El mote con huesillo tiene gluten?</summary>
+      <p>Sí: el mote es trigo pelado, no maíz. Es uno de los alimentos chilenos que más celíacos consumen sin saber que contiene gluten.</p>
+    </details>
+    <details>
+      <summary>¿Qué significan los veredictos sí / con moderación / evitar?</summary>
+      <p><strong>Sí</strong>: el alimento calza con la lógica de la condición en porciones habituales. <strong>Con moderación</strong>: entra en la pauta con porción acotada o preparación ajustada. <strong>Evitar</strong>: su perfil de nutrientes (azúcar, sodio, potasio, gluten o grasa) choca directamente con la condición.</p>
+    </details>
+    <details>
+      <summary>¿El sitio funciona sin conexión?</summary>
+      <p>Sí. Es una app web instalable (PWA): una vez visitado, el buscador y las guías quedan guardados en el teléfono y funcionan offline, pensado para consultar en el supermercado o comiendo fuera.</p>
+    </details>
+  </div>
+</main>
+<footer class="sitio">
+  <p>¿Puedo comer esto? — proyecto educativo chileno. Fuentes: MINSAL (Guías alimentarias, Encuesta Nacional de Salud, guías clínicas GES), INTA (composición de alimentos chilenos), OMS (sodio, azúcares libres, alcohol), Ley 20.606 (sellos) y Ley 21.362 (Ley Celíaca). Última revisión: 2026-08-03.</p>
+  <p><strong>Este sitio no entrega consejo médico.</strong> Consulta a tu nutricionista o médico tratante antes de cambiar tu pauta.</p>
+</footer>
+</body>
+</html>

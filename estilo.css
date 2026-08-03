@@ -1,0 +1,134 @@
+:root {
+  --fondo: #fbfaf7; --texto: #1f2933; --suave: #5c6b7a; --suave-fuerte: #3d4a56; --borde: #e4e0d8;
+  --tarjeta: #ffffff; --acento: #0d7a5f; --acento-texto: #ffffff;
+  /* Veredictos: verde/ámbar/rojo oscurecidos a contraste AA sobre tarjeta blanca */
+  --si: #1e7e34; --si-fondo: #e6f4ea;
+  --mod: #9a6200; --mod-fondo: #fdf3dc;
+  --no: #b42318; --no-fondo: #fdeceb;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fondo: #14181d; --texto: #e8e6e1; --suave: #9aa5b1; --suave-fuerte: #c3cbd3; --borde: #2c333b;
+    --tarjeta: #1c2229; --acento: #2fbf94;
+    --si: #4cc26e; --si-fondo: #17301f;
+    --mod: #e0a83c; --mod-fondo: #2f2410;
+    --no: #f0685a; --no-fondo: #33191a;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--fondo); color: var(--texto);
+  font: 17px/1.65 -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+main { max-width: 780px; margin: 0 auto; padding: 0 20px 60px; }
+header.sitio {
+  border-bottom: 1px solid var(--borde); padding: 14px 20px; display: flex;
+  gap: 14px; align-items: baseline; flex-wrap: wrap;
+}
+header.sitio a { color: var(--texto); text-decoration: none; font-weight: 700; }
+header.sitio a.marca { display: inline-flex; align-items: center; gap: 7px; }
+header.sitio .logo { width: 20px; height: 20px; flex: none; fill: var(--acento); }
+header.sitio nav a { color: var(--suave); font-weight: 400; font-size: 15px; margin-right: 12px; }
+h1 { font-size: 33px; line-height: 1.2; margin: 34px 0 8px; }
+h2 { font-size: 24px; margin: 36px 0 10px; }
+h3 { font-size: 19px; margin: 26px 0 8px; }
+@media (max-width: 480px) {
+  h1 { font-size: 26px; margin: 24px 0 6px; }
+  h2 { font-size: 21px; margin: 28px 0 8px; }
+  main { padding: 0 16px 44px; }
+}
+p, li { color: var(--texto); }
+.frescura { color: var(--suave); font-size: 13px; margin: 0 0 16px; }
+.sumario { color: var(--suave-fuerte); font-size: 18px; margin-top: 0; }
+a { color: var(--acento); }
+img { max-width: 100%; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--borde); vertical-align: top; }
+th { font-weight: 700; border-bottom: 2px solid var(--acento); }
+
+/* Aviso educativo — SIEMPRE visible, es la regla de seguridad del sitio */
+.aviso {
+  background: var(--mod-fondo); border: 1px solid var(--borde); border-left: 4px solid var(--mod);
+  border-radius: 10px; padding: 12px 16px; font-size: 14px; color: var(--texto); margin: 18px 0;
+}
+.aviso strong { color: var(--mod); }
+
+/* Buscador y filtros */
+.buscador-fila { display: flex; gap: 10px; flex-wrap: wrap; margin: 20px 0 4px; }
+.buscador-fila input[type="search"] {
+  flex: 1 1 220px; padding: 10px 14px; border-radius: 8px; border: 1px solid var(--borde);
+  background: var(--tarjeta); color: var(--texto); font-size: 15px;
+}
+.buscador-fila select {
+  padding: 10px 14px; border-radius: 8px; border: 1px solid var(--borde);
+  background: var(--tarjeta); color: var(--texto); font-size: 15px;
+}
+.buscador-fila input[type="search"]::placeholder { color: var(--suave); opacity: 1; }
+.sin-resultados { color: var(--suave); font-size: 14px; margin: 6px 0 0; }
+
+/* Tarjetas de alimentos */
+.tarjetas { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; margin: 24px 0; }
+.tarjeta {
+  background: var(--tarjeta); border: 1px solid var(--borde); border-radius: 12px; padding: 16px 18px;
+}
+.tarjeta h3 { margin: 0 0 6px; font-size: 17px; }
+.tarjeta .categoria { display: block; color: var(--suave); font-size: 12px; margin-top: 8px; }
+.tarjeta p { color: var(--suave); font-size: 14px; margin: 4px 0 0; }
+
+/* Píldoras de veredicto */
+.veredicto {
+  display: inline-block; font-size: 12.5px; font-weight: 700; border-radius: 999px;
+  padding: 2px 10px; margin: 2px 6px 2px 0; white-space: nowrap;
+}
+.veredicto.si { color: var(--si); background: var(--si-fondo); }
+.veredicto.moderacion { color: var(--mod); background: var(--mod-fondo); }
+.veredicto.evitar { color: var(--no); background: var(--no-fondo); }
+
+/* Detalle de un alimento (fila expandida en el index) */
+.detalle {
+  grid-column: 1 / -1; background: var(--tarjeta); border: 1px solid var(--acento);
+  border-radius: 12px; padding: 16px 18px;
+}
+.detalle h3 { margin-top: 0; }
+.detalle table { margin-top: 8px; }
+.detalle .fuente { color: var(--suave); font-size: 12.5px; }
+
+/* CTA captura de correo */
+.cta {
+  background: var(--tarjeta); border: 1px solid var(--borde); border-top: 3px solid var(--acento);
+  border-radius: 12px; padding: 20px 22px; margin: 30px 0;
+}
+.cta h3 { margin-top: 0; }
+.cta p { color: var(--suave); font-size: 15px; }
+.lead-form { display: flex; gap: 10px; flex-wrap: wrap; }
+.lead-form input[type="email"] {
+  flex: 1 1 220px; padding: 11px 14px; border-radius: 8px; border: 1px solid var(--borde);
+  background: var(--fondo); color: var(--texto); font-size: 15px;
+}
+.lead-form button {
+  padding: 11px 18px; border-radius: 8px; border: 0; cursor: pointer;
+  background: var(--acento); color: var(--acento-texto); font-weight: 600; font-size: 15px;
+}
+.lead-form button:disabled { opacity: .6; cursor: default; }
+.lead-form .hp { position: absolute; left: -9999px; top: -9999px; height: 1px; width: 1px; overflow: hidden; }
+.boletin-estado { margin: 10px 0 0; font-size: 14.5px; }
+.boletin-estado.boletin-ok { color: var(--si); }
+.boletin-estado.boletin-error { color: var(--no); }
+
+/* Lista de guías (crosslinks pSEO) */
+.guias-lista { list-style: none; padding: 0; margin: 18px 0; }
+.guias-lista li { margin: 0 0 8px; }
+.guias-lista a { text-decoration: none; font-weight: 600; }
+.guias-lista a:hover { text-decoration: underline; }
+.guias-lista .nota { color: var(--suave); font-size: 14px; }
+
+/* FAQ con details/summary */
+.faq details { border-bottom: 1px solid var(--borde); padding: 10px 0; }
+.faq summary { cursor: pointer; font-weight: 600; }
+.faq details p { margin: 8px 0 4px; }
+
+footer.sitio {
+  border-top: 1px solid var(--borde); padding: 18px 20px 30px; color: var(--suave);
+  font-size: 13.5px; max-width: 780px; margin: 0 auto;
+}
+footer.sitio a { color: var(--suave); }

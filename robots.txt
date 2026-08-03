@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://psr109.github.io/puedo-comer/sitemap.xml

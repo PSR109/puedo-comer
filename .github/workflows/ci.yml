@@ -1,0 +1,51 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# CI — ¿Puedo comer esto? (sitio estático, sin build step).
+#
+# Gates baratos y sin dependencias externas (todo Node puro bajo scripts/),
+# mismo patrón que guias-chile:
+#   1. check-html.mjs     → HTML estructuralmente válido (doctype, charset,
+#                            título, canonical, etiquetas balanceadas, fechas
+#                            en JSON-LD Article).
+#   2. check-links.mjs    → todo href/src interno resuelve a un archivo real.
+#   3. check-sitemap.mjs  → sitemap.xml XML válido, sin DTD/entidades, y toda
+#                            <loc> corresponde a un archivo real del repo.
+#   4. check-data.mjs     → data/alimentos.json: 5 patologías por alimento,
+#                            veredicto válido, porción + nota + fuente
+#                            (regla anti afirmaciones clínicas inventadas).
+#   5. check-pwa.mjs      → manifest válido con íconos 192/512 reales,
+#                            PRE_CACHE del service worker sin rutas muertas,
+#                            manifest linkeado en todas las páginas.
+# ─────────────────────────────────────────────────────────────────────────────
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    name: checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - name: HTML válido (estructura + balance de etiquetas + canonical)
+        run: node scripts/check-html.mjs
+      - name: Enlaces internos sin roturas
+        run: node scripts/check-links.mjs
+      - name: sitemap.xml válido y sin URLs muertas
+        run: node scripts/check-sitemap.mjs
+      - name: Base de alimentos íntegra (veredictos con fuente)
+        run: node scripts/check-data.mjs
+      - name: PWA instalable y offline real
+        run: node scripts/check-pwa.mjs
